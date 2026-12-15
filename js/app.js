@@ -213,7 +213,7 @@
             var currentUrl = new URL(window.location.href);
             if (currentUrl.searchParams.get('lang') !== safeLang) {
                 currentUrl.searchParams.set('lang', safeLang);
-                window.history.replaceState({}, '', currentUrl.pathname + '?' + currentUrl.searchParams.toString());
+                window.history.replaceState({}, '', currentUrl.pathname + '?' + currentUrl.searchParams.toString() + (currentUrl.hash || ''));
             }
         } catch (_) {}
         document.querySelectorAll('.related-grid a').forEach(function(link) {
