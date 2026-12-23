@@ -1,4 +1,4 @@
-const CACHE_NAME = 'emotional-age-v6-persona-theme';
+const CACHE_NAME = 'emotional-age-v7-persona-theme';
 const urlsToCache = [
   './',
   './index.html',
