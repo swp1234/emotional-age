@@ -1,16 +1,16 @@
 {
   "meta": {
-    "title": "Duygusal Yas Testi | DopaBrain",
-    "description": "Duygusal yasini kesfet! 12 soruyla duygusal olgunlugunu, empati yetenegini ve oz farkindaligini olc."
+    "title": "Duygusal Yaş Testi | DopaBrain",
+    "description": "Duygusal yaşını keşfet! 12 soruyla duygusal olgunluğunu, empati yeteneğini ve öz farkındalığını ölç."
   },
   "a11y": {
     "skip": "Iceriye atla"
   },
   "app": {
-    "title": "Duygusal Yas Testi",
-    "subtitle": "Kalbinin yasi kac?",
-    "description": "Duygu duzenlemesi, empati ve oz farkindalik hakkinda 12 soruyu cevaplayarak gercek duygusal yasini kesfet.",
-    "start": "Duygusal Yasimi Kesfet"
+    "title": "Duygusal Yaş Testi",
+    "subtitle": "Kalbinin yaşı kaç?",
+    "description": "Duygu düzenlemesi, empati ve öz farkındalık hakkında 12 soruyu cevaplayarak gerçek duygusal yaşını keşfet.",
+    "start": "Duygusal Yaşımı Keşfet"
   },
   "quiz": {
     "progress": "{current} / {total}",
@@ -19,34 +19,34 @@
   },
   "tiers": {
     "child": {
-      "name": "Duygusal Cocuk",
+      "name": "Duygusal Çocuk",
       "emoji": "😢",
-      "desc": "Duygularin direksiyonda! Bir cocuk gibi, dusunmeden tepki veriyorsun. Duygular sert ve hizli vuruyor ve henuz duygusal dalgalari surmeyi ogrenmemissin. Iyi haber? Farkindalik buyumenin ilk adimi!"
+      "desc": "Duyguların direksiyonda! Bir çocuk gibi, düşünmeden tepki veriyorsun. Duygular sert ve hızlı vuruyor ve henüz duygusal dalgaları sürmeyi öğrenmemişsin. İyi haber? Farkındalık büyümenin ilk adımı!"
     },
     "teen": {
       "name": "Duygusal Ergen",
       "emoji": "😖",
-      "desc": "Duygularini yonetmeyi ogreniyorsun ama hala gelisim asamasinda. Bazen iyi idare ediyorsun, bazen duygular agir basiyor. Dogru yoldasin — devam et!"
+      "desc": "Duygularını yönetmeyi öğreniyorsun ama hâlâ gelişim aşamasında. Bazen iyi idare ediyorsun, bazen duygular ağır basıyor. Doğru yoldasın — devam et!"
     },
     "young": {
-      "name": "Duygusal Genc Yetiskin",
+      "name": "Duygusal Genç Yetişkin",
       "emoji": "😊",
-      "desc": "Gercek duygusal zeka gelistiriyorsun! Genellikle duygularini yonetebilir, empati gosterebilir ve catismalari belli bir olgunlukla ele alabilirsin. Daha derin baglantilar icin araclar insa ediyorsun!"
+      "desc": "Gerçek duygusal zeka geliştiriyorsun! Genellikle duygularını yönetebilir, empati gösterebilir ve çatışmaları belli bir olgunlukla ele alabilirsin. Daha derin bağlantılar için araçlar inşa ediyorsun!"
     },
     "mature": {
       "name": "Duygusal Olarak Olgun",
       "emoji": "🧘",
-      "desc": "Guzel bir denge buldun. Duygularini anliyorsun, saglikli sinirlar koyuyorsun ve yasama empati ve bilgelikle yaklasiyorsun. Insanlar duygusal istikrarin sayesinde yaninda kendini guvende hissediyor."
+      "desc": "Güzel bir denge buldun. Duygularını anlıyorsun, sağlıklı sınırlar koyuyorsun ve yaşama empati ve bilgelikle yaklaşıyorsun. İnsanlar duygusal istikrarın sayesinde yanında kendini güvende hissediyor."
     },
     "elder": {
       "name": "Duygusal Bilge",
       "emoji": "🧓",
-      "desc": "Gercek ic calismadan gelen derin duygusal bilgelige sahipsin. Hayatin firtinalarinda zarafetle yol aliyorsun, kendini kaybetmeden baskalarina alan yaratiyorsun ve aciyi buyumeye donusturuyorsun. Nadir bir isiksin."
+      "desc": "Gerçek iç çalışmadan gelen derin duygusal bilgeliğe sahipsin. Hayatın fırtınalarında zarafetle yol alıyorsun, kendini kaybetmeden başkalarına alan yaratıyorsun ve acıyı büyümeye dönüştürüyorsun. Nadir bir ışıksın."
     }
   },
   "result": {
     "title": "Duygusal Yasin",
-    "yearsOld": "yas",
+    "yearsOld": "yaş",
     "retake": "Tekrar Yap",
     "moreTests": "Daha fazla keşfet",
     "spectrumLeft": "Tepkisel",
@@ -63,19 +63,19 @@
     "futureSelf": "Gelecekteki Ben"
   },
   "radar": {
-    "regulation": "Duzenleme",
+    "regulation": "Düzenleme",
     "empathy": "Empati",
-    "conflict": "Catisma",
-    "awareness": "Farkindalik",
-    "vulnerability": "Savunmasizlik",
-    "boundaries": "Sinirlar"
+    "conflict": "Çatışma",
+    "awareness": "Farkındalık",
+    "vulnerability": "Savunmasızlık",
+    "boundaries": "Sınırlar"
   },
   "share": {
-    "title": "Sonucunu Paylas",
-    "text": "Duygusal yasim {age}! Ben \"{tier}\" 😢 Seninkini ogren:",
-    "twitter": "X'te Paylas",
+    "title": "Sonucunu Paylaş",
+    "text": "Duygusal yaşım {age}! Ben \"{tier}\" 😢 Seninkini öğren:",
+    "twitter": "X'te Paylaş",
     "copyUrl": "Linki Kopyala",
-    "copied": "Kopyalandi!",
+    "copied": "Kopyalandı!",
     "downloadCard": "Kartı Kaydet"
   },
   "nav": {
