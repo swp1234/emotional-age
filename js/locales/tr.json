@@ -4,7 +4,7 @@
     "description": "Duygusal yaşını keşfet! 12 soruyla duygusal olgunluğunu, empati yeteneğini ve öz farkındalığını ölç."
   },
   "a11y": {
-    "skip": "Iceriye atla"
+    "skip": "İçeriğe atla"
   },
   "app": {
     "title": "Duygusal Yaş Testi",
@@ -45,7 +45,7 @@
     }
   },
   "result": {
-    "title": "Duygusal Yasin",
+    "title": "Duygusal Yaşın",
     "yearsOld": "yaş",
     "retake": "Tekrar Yap",
     "moreTests": "Daha fazla keşfet",
