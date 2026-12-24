@@ -6,11 +6,11 @@
     const TOTAL = EMOJI.length;
     const URL_NEUTRAL = 'https://dopabrain.com/emotional-age/';
     const TIERS = [
-        { key: 'child', from: 0, to: 20, min: 5, max: 10 },
-        { key: 'teen', from: 21, to: 40, min: 11, max: 17 },
-        { key: 'young', from: 41, to: 60, min: 18, max: 30 },
-        { key: 'mature', from: 61, to: 80, min: 31, max: 55 },
-        { key: 'elder', from: 81, to: 100, min: 56, max: 80 }
+        { key: 'child', from: 0, to: 30, min: 5, max: 10 },
+        { key: 'teen', from: 31, to: 43, min: 11, max: 17 },
+        { key: 'young', from: 44, to: 56, min: 18, max: 30 },
+        { key: 'mature', from: 57, to: 69, min: 31, max: 55 },
+        { key: 'elder', from: 70, to: 100, min: 56, max: 80 }
     ];
     const art = window.EMOTION_ART;
     const sent = new Set();
