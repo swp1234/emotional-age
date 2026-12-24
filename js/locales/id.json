@@ -154,6 +154,74 @@
       "zodiac": {
         "name": "Kecocokan Zodiak"
       }
+    },
+    "reading": {
+      "title": "Di mana kamu lebih goyah",
+      "note": "Tiap wajah adalah rata-rata jawabanmu di situasi itu.",
+      "groups": [
+        "Dengan orang dekat",
+        "Saat berbenturan dengan orang",
+        "Saat menanggung sendiri"
+      ],
+      "hot": [
+        "Dari ketiganya, kamu paling goyah di depan orang dekat. Makin besar rasa sayangnya, makin besar reaksinya.",
+        "Dari ketiganya, kamu paling goyah saat berbenturan dengan orang lain. Rasa tidak adil atau diabaikan tampaknya jadi pemicunya.",
+        "Dari ketiganya, kamu paling goyah saat menanggung sendiri. Mungkin kamu lebih keras pada diri sendiri daripada pada orang lain."
+      ],
+      "even": "Reaksimu mirip di ketiga situasi. Mungkin lebih bergantung pada tenagamu hari itu daripada siapa yang dihadapi.",
+      "all": "Baca kesepuluh jawabanmu",
+      "lines": [
+        [
+          "Kamu sudah menantikannya, jadi marah keluar lebih dulu. Kalimat “aku kecewa” mungkin belum terucap.",
+          "Kamu tidak bilang “tidak apa-apa”, juga tidak bilang marah. Temanmu mungkin tidak tahu kamu kecewa.",
+          "Kamu melihat pertemanannya dulu, baru janjinya. Kalau sering terjadi, boleh saja bilang kamu kecewa."
+        ],
+        [
+          "Komentar soal kerjaan terdengar seperti komentar soal dirimu. Di depan orang lain, kamu lebih cepat bertahan.",
+          "Kamu menunda bantahan dan juga persetujuan. Cocok untuk bertanya lagi nanti saat berdua.",
+          "Kamu mendengar isinya dulu, baru rasa malunya. Yang berguna kamu simpan."
+        ],
+        [
+          "Waktu tanpa balasan terisi dugaan buruk. Yang paling berat di jawaban ini adalah menunggunya.",
+          "Kamu kepikiran, tapi tidak membesar-besarkan dugaan. Satu hal kecil untuk dikerjakan akan membantu.",
+          "Kamu tidak mengukur sayang dari cepatnya balasan. Jadi malammu tetap milikmu."
+        ],
+        [
+          "Kamu menyalahkan diri lebih lama daripada melihat kesalahannya. Yang harus dibereskan masih di sana.",
+          "Perih, tapi kamu tidak runtuh. Tentukan apa yang dibereskan dulu, lalu kamu bisa bergerak.",
+          "Kamu berhenti menyalahkan diri dan mulai membereskan. Kesalahan dan dirimu kamu pisahkan."
+        ],
+        [
+          "Keadilan lebih penting daripada beberapa menit. Kamu benar, tapi suaramu bisa naik lebih dulu.",
+          "Mengganggu, tapi belum sampai perlu turun tangan. Kamu masih menimbang mau bicara atau tidak.",
+          "Kamu menyimpan tenaga untuk hal lain. Kalau sedang buru-buru, satu kalimat pelan juga boleh."
+        ],
+        [
+          "Sudah selesai, tapi rasa penasarannya tertinggal. Makin lama dilihat, makin pendek harimu sendiri.",
+          "Hatimu tergerak, tapi kamu tidak menggali. Belum sepenuhnya biasa saja.",
+          "Kabar barunya kamu biarkan jadi urusannya. Ceritamu sudah masuk halaman berikutnya."
+        ],
+        [
+          "Dari kabar temanmu, yang terlihat dulu adalah apa yang belum kamu punya. Rasa iri menunjukkan apa yang kamu inginkan.",
+          "Senang dan iri hadir bersamaan. Dua-duanya nyata, tidak perlu ada yang disembunyikan.",
+          "Bagianmu dan bagian temanmu kamu pisahkan. Ucapan selamat keluar lebih dulu."
+        ],
+        [
+          "Rasanya percuma dijelaskan, jadi kamu menutup diri. Salah pahamnya tetap ada dan kesalnya bisa membesar.",
+          "Antara menjelaskan dan tidak, kamu setengah-setengah. Meluruskan satu hal saja sudah cukup.",
+          "Sebelum bilang “salah”, kamu memikirkan bagaimana itu terdengar baginya. Kamu mau mengulang walau butuh waktu."
+        ],
+        [
+          "Makin berat, makin rapat pintunya. Kamu menyendiri untuk istirahat, tapi bisa jadi makin sepi.",
+          "Kamu tidak bersembunyi, juga tidak minta tolong, hanya bertahan. Orang lain mungkin tidak menyadarinya.",
+          "Kamu tidak memikul semuanya sendiri, kamu memilih bantuan dan istirahat. Lebih mudah selagi tenagamu masih ada."
+        ],
+        [
+          "Kamu membalas setimpal. Lega, tapi orang asing bisa mengambil seluruh harimu.",
+          "Kamu tidak membalas, tapi masih terpikir. Kata-kata itu tidak perlu dibawa pulang.",
+          "Kamu tidak menganggap kekasaran itu salahmu. Kalau kelewatan, kamu boleh pergi."
+        ]
+      ]
     }
   }
 }

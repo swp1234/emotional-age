@@ -146,6 +146,74 @@
       "zodiac": {
         "name": "Compatibilidade Zodiacal"
       }
+    },
+    "reading": {
+      "title": "Onde você balança mais",
+      "note": "Cada rosto é a média das suas respostas nessas situações.",
+      "groups": [
+        "Com pessoas próximas",
+        "Quando você se choca com alguém",
+        "Quando tudo fica com você"
+      ],
+      "hot": [
+        "Dos três casos, foi com pessoas próximas que você mais balançou. Quanto mais carinho, maior a reação.",
+        "Dos três casos, foi no choque com os outros que você mais balançou. Sentir injustiça ou descaso parece ser o gatilho.",
+        "Dos três casos, foi ao carregar algo a sós que você mais balançou. Talvez você cobre mais de si do que dos outros."
+      ],
+      "even": "Você reagiu de forma parecida nos três casos. Talvez dependa mais da sua energia no dia do que de quem está na frente.",
+      "all": "Leia suas dez respostas",
+      "lines": [
+        [
+          "Você esperava por esse encontro, então a raiva saiu primeiro. O “fiquei triste” pode ter ficado sem ser dito.",
+          "Você não disse nem “tudo bem” nem “fiquei com raiva”. Seu amigo pode não saber que doeu.",
+          "Você olhou para a amizade antes do plano. Se isso se repetir, também pode dizer que dói."
+        ],
+        [
+          "Falavam do trabalho, e soou como se falassem de você. Na frente dos outros, a defesa veio mais rápido.",
+          "Você adiou tanto a resposta quanto o acordo. Bom para perguntar de novo depois, a sós.",
+          "Você ouviu o conteúdo antes da vergonha. Fica com o que serve."
+        ],
+        [
+          "Você encheu o silêncio com ideias ruins. O mais difícil nesta resposta é a própria espera.",
+          "Incomodou, mas você não alimentou as ideias. Ter algo pequeno para fazer ajudaria.",
+          "Você não mediu o carinho pela rapidez da resposta. Assim sua noite continuou sua."
+        ],
+        [
+          "Você se culpou por mais tempo do que olhou para o erro. O que precisa de conserto continua lá.",
+          "Doeu, mas você não desabou. Decida o que consertar primeiro e dá para andar.",
+          "Você encurtou a culpa e foi consertar. Separou o erro de quem você é."
+        ],
+        [
+          "A justiça importava mais do que alguns minutos. Você tem razão, mas a voz pode subir antes das palavras.",
+          "Incomodou, mas não a ponto de intervir. Você ainda pensava se falaria algo.",
+          "Você guardou energia para outra coisa. Com pressa, uma frase tranquila também vale."
+        ],
+        [
+          "Acabou, mas a curiosidade ficou. Quanto mais você olha, mais curto fica o seu dia.",
+          "Mexeu com você, mas você não foi atrás. Ainda não é totalmente indiferente.",
+          "Você deixou as novidades com quem elas são. Sua história já virou a página."
+        ],
+        [
+          "Na notícia do amigo, você viu primeiro o que não tem. A inveja aponta para o que você quer.",
+          "Havia alegria e inveja juntas. As duas são reais, não precisa esconder nenhuma.",
+          "Você separou o que é seu do que é do amigo. Os parabéns vieram primeiro."
+        ],
+        [
+          "Parecia inútil falar, e você fechou a porta. O mal-entendido fica e a frustração pode crescer.",
+          "Você ficou entre explicar e não explicar. Basta esclarecer um ponto só.",
+          "Antes de dizer “não é isso”, você pensou em como soou para o outro. Prefere repetir, mesmo que demore."
+        ],
+        [
+          "Quanto mais difícil, mais fechada a porta. Você se afastou para descansar, mas ali pode ficar mais solitário.",
+          "Você não se escondeu nem pediu ajuda: aguentou. Os outros podem não perceber.",
+          "Você não carregou tudo: escolheu ajuda e descanso. Fica mais fácil enquanto ainda há força."
+        ],
+        [
+          "Você devolveu o que recebeu. Alivia, mas um desconhecido pode tomar o seu dia inteiro.",
+          "Você não revidou, mas ficou com aquilo. Não precisa levar essas palavras para casa.",
+          "Você não tomou a grosseria como culpa sua. Se passar do limite, pode ir embora."
+        ]
+      ]
     }
   }
 }

@@ -146,6 +146,74 @@
       "zodiac": {
         "name": "Zodiac Compatibility"
       }
+    },
+    "reading": {
+      "title": "Where it shook you more",
+      "note": "Each face is the average of your answers in that place.",
+      "groups": [
+        "With people close to you",
+        "When someone crosses you",
+        "When it is all on you"
+      ],
+      "hot": [
+        "Of the three, people close to you shook you the most. The more you had given, the bigger the reaction.",
+        "Of the three, being crossed by others shook you the most. Feeling wronged or ignored seems to be the switch.",
+        "Of the three, carrying things alone shook you the most. You may be stricter with yourself than with others."
+      ],
+      "even": "You reacted much the same in all three places. It may depend more on your energy that day than on who is there.",
+      "all": "Read all ten answers",
+      "lines": [
+        [
+          "You had looked forward to it, so anger came out first. “I’m disappointed” may have been left unsaid.",
+          "You said neither “fine” nor “I’m angry”. Your friend may not know you were let down.",
+          "You looked at the friendship before the plan. If it keeps happening, it is fine to say it hurts."
+        ],
+        [
+          "A comment on the work sounded like a comment on you. With others watching, you put up the shield faster.",
+          "You held back both the comeback and the agreement. A good answer for asking again once the room is empty.",
+          "You heard the content before the embarrassment. You keep the parts you can use."
+        ],
+        [
+          "You filled the silence with bad guesses. Waiting itself is the hardest part of this answer.",
+          "It bothered you, but you did not feed the guesses. One small thing to do meanwhile would make it easier.",
+          "You did not measure love by reply speed. That way your evening stayed yours."
+        ],
+        [
+          "You blamed yourself longer than you looked at the mistake. The thing to fix is still waiting.",
+          "It stung, but you did not fall apart. Decide what to fix first and you can move.",
+          "You cut the blaming short and went on to fixing. You kept the mistake and yourself apart."
+        ],
+        [
+          "Fairness mattered more than the few minutes. You have a point, but your voice may get there first.",
+          "It annoyed you, though not enough to step in. You were still weighing whether to say something.",
+          "You saved your energy for something better. On a rushed day, one quiet sentence is fine too."
+        ],
+        [
+          "It is over, but the curiosity stayed. The more you look, the shorter your own day gets.",
+          "It moved you, but you did not dig. You are not quite indifferent yet.",
+          "You left their news with them. Your own story has already turned the page."
+        ],
+        [
+          "In your friend’s news, you first saw what you do not have. Envy points at what you want.",
+          "Joy and envy were both there. Both are real, so neither has to hide.",
+          "You kept your share and your friend’s share apart. Congratulations came first."
+        ],
+        [
+          "You closed the door because talking seemed useless. The misunderstanding stays, and the frustration can grow.",
+          "You were half and half about explaining. Setting one point straight is enough.",
+          "Before saying “wrong”, you checked how it had sounded to them. You would rather say it again, even if it takes time."
+        ],
+        [
+          "The harder it got, the tighter you shut the door. You went off to rest, but it can get lonelier there.",
+          "You neither hid nor reached out, you just held on. Others may not notice that you are holding on.",
+          "You did not carry it all alone; you chose help and rest. It is easier while you still have some strength left."
+        ],
+        [
+          "You gave back what you got. It feels good, but a stranger can end up filling your whole day.",
+          "You did not hit back, but it stayed with you. You do not have to carry those words home.",
+          "You did not take the rudeness as your fault. If it goes too far, you can still walk away."
+        ]
+      ]
     }
   }
 }

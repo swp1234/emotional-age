@@ -12,6 +12,8 @@
         { key: 'mature', from: 57, to: 69, min: 31, max: 55 },
         { key: 'elder', from: 70, to: 100, min: 56, max: 80 }
     ];
+    // Scenes by place: people close to you, being crossed by others, carrying it alone.
+    const PLACES = [[0, 2, 5, 6], [1, 4, 7, 9], [3, 8]];
     const art = window.EMOTION_ART;
     const sent = new Set();
     let answers = []; // 0 = the heated reaction, 4 = the calm one
@@ -106,6 +108,10 @@
         box.querySelector('h2').textContent = t(`v2.${kind}`);
         box.querySelector('p').textContent = t(`${key}.text`);
         box.querySelector('strong').textContent = t(`${key}.${calm ? 'right' : 'left'}`);
+        const why = document.createElement('p');
+        why.className = 'ea-why';
+        why.textContent = lineFor(index);
+        box.append(why);
         if (!calm) {
             const tip = document.createElement('p');
             tip.className = 'ea-tip';
@@ -115,6 +121,45 @@
             box.append(tip);
         }
         return box;
+    }
+    // One written line per answer: heated side, middle, calm side.
+    const lineFor = index => t('v2.reading.lines')[index][answers[index] < 2 ? 0 : answers[index] === 2 ? 1 : 2];
+    function renderReading() {
+        const means = PLACES.map(list => list.reduce((sum, i) => sum + answers[i], 0) / list.length);
+        const low = Math.min(...means);
+        const spread = Math.max(...means) - low;
+        const place = document.createElement('section');
+        place.className = 'ea-card ea-places';
+        place.innerHTML = '<h2></h2><ul></ul><p class="ea-why"></p><p class="ea-small"></p>';
+        place.querySelector('h2').textContent = t('v2.reading.title');
+        place.querySelector('ul').replaceChildren(...means.map((mean, i) => {
+            const row = document.createElement('li');
+            row.innerHTML = `${art.face(Math.round(mean))}<span></span>`;
+            row.querySelector('span').textContent = t('v2.reading.groups')[i];
+            return row;
+        }));
+        // Name a place only when it is clearly the lowest one; a tie or an all-calm result gets no claim.
+        const single = means.filter(mean => mean === low).length === 1;
+        place.querySelector('.ea-why').textContent = spread < .75 ? t('v2.reading.even') : single && low < 2.5 ? t('v2.reading.hot')[means.indexOf(low)] : '';
+        place.querySelector('.ea-small').textContent = t('v2.reading.note');
+        const all = document.createElement('details');
+        all.className = 'ea-card ea-all';
+        all.innerHTML = '<summary></summary><ol></ol>';
+        all.querySelector('summary').textContent = t('v2.reading.all');
+        all.querySelector('ol').replaceChildren(...answers.map((level, i) => {
+            const row = document.createElement('li');
+            row.innerHTML = `${art.face(level)}<div><strong></strong><p></p></div>`;
+            row.querySelector('strong').textContent = t(`scenarios.s${i + 1}.text`);
+            row.querySelector('p').textContent = lineFor(i);
+            if (level < 2) {
+                const tip = document.createElement('p');
+                tip.className = 'ea-try';
+                tip.textContent = `→ ${t('v2.tips')[i]}`;
+                row.lastChild.append(tip);
+            }
+            return row;
+        }));
+        $('reading').replaceChildren(place, all);
     }
     function renderResult() {
         const index = tierIndex();
@@ -132,6 +177,7 @@
             parts.push(box);
         }
         $('moments').replaceChildren(...parts);
+        renderReading();
         $('feedback').textContent = '';
     }
 

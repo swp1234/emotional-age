@@ -154,6 +154,74 @@
       "zodiac": {
         "name": "Compatibilité Astrologique"
       }
+    },
+    "reading": {
+      "title": "Là où cela vous touche le plus",
+      "note": "Chaque visage est la moyenne de vos réponses dans ces situations.",
+      "groups": [
+        "Avec vos proches",
+        "Quand quelqu’un vous heurte",
+        "Quand tout repose sur vous"
+      ],
+      "hot": [
+        "Des trois cas, ce sont vos proches qui vous ont le plus touché. Plus l’attachement est grand, plus la réaction l’est aussi.",
+        "Des trois cas, ce sont les heurts avec les autres qui vous ont le plus touché. Le sentiment d’injustice ou d’être ignoré semble être le déclencheur.",
+        "Des trois cas, c’est de porter les choses à vous seul qui vous a le plus touché. Vous êtes peut-être plus sévère avec vous-même qu’avec les autres."
+      ],
+      "even": "Vous avez réagi à peu près pareil dans les trois cas. Cela dépend peut-être plus de votre énergie du jour que de la personne en face.",
+      "all": "Lire vos dix réponses",
+      "lines": [
+        [
+          "Vous attendiez ce moment, alors la colère est sortie en premier. « Je suis déçu » est peut-être resté non dit.",
+          "Vous n’avez dit ni « pas grave » ni « je suis fâché ». Votre ami ne sait peut-être pas que cela vous a déçu.",
+          "Vous avez regardé l’amitié avant le rendez-vous. Si cela se répète, vous pouvez dire que cela vous blesse."
+        ],
+        [
+          "Une remarque sur le travail a sonné comme une remarque sur vous. Devant les autres, vous vous êtes protégé plus vite.",
+          "Vous avez remis à plus tard la réplique comme l’accord. Une bonne réponse pour en reparler ensuite à deux.",
+          "Vous avez entendu le fond avant la gêne. Vous gardez ce qui peut servir."
+        ],
+        [
+          "Vous avez rempli le silence de mauvaises idées. Le plus dur ici, c’est l’attente elle-même.",
+          "Cela vous travaillait, mais vous n’avez pas nourri les idées. Une petite chose à faire en attendant aiderait.",
+          "Vous n’avez pas mesuré l’amour à la vitesse des réponses. Votre soirée est donc restée la vôtre."
+        ],
+        [
+          "Vous vous en êtes voulu plus longtemps que vous n’avez regardé l’erreur. Ce qu’il faut réparer attend toujours.",
+          "Cela a piqué, mais vous ne vous êtes pas effondré. Choisissez quoi réparer d’abord et vous pourrez avancer.",
+          "Vous avez abrégé les reproches pour passer à la réparation. Vous avez séparé l’erreur de vous-même."
+        ],
+        [
+          "La justice comptait plus que ces quelques minutes. Vous avez raison, mais la voix peut monter avant les mots.",
+          "Cela vous a agacé, pas assez pour intervenir. Vous pesiez encore s’il fallait dire quelque chose.",
+          "Vous avez gardé votre énergie pour autre chose. Un jour pressé, une phrase calme convient aussi."
+        ],
+        [
+          "C’est fini, mais la curiosité est restée. Plus vous regardez, plus votre propre journée raccourcit.",
+          "Cela a remué quelque chose, mais vous n’avez pas fouillé. Ce n’est pas encore tout à fait égal.",
+          "Vous avez laissé ces nouvelles à qui elles appartiennent. Votre histoire a déjà tourné la page."
+        ],
+        [
+          "Dans la nouvelle de votre ami, vous avez d’abord vu ce qui vous manque. L’envie montre ce que vous désirez.",
+          "La joie et l’envie étaient là toutes les deux. Les deux sont vraies, inutile d’en cacher une.",
+          "Vous avez séparé votre part de celle de votre ami. Les félicitations sont venues en premier."
+        ],
+        [
+          "Parler semblait inutile, alors vous avez fermé la porte. Le malentendu reste et la frustration peut grandir.",
+          "Expliquer ou non, vous étiez partagé. Clarifier un seul point suffit.",
+          "Avant de dire « c’est faux », vous avez pensé à ce que l’autre avait entendu. Vous préférez redire, même si cela prend du temps."
+        ],
+        [
+          "Plus c’était dur, plus la porte se fermait. Vous vouliez vous reposer, mais la solitude peut y grandir.",
+          "Vous ne vous êtes ni caché ni confié, vous avez tenu. Les autres ne le voient peut-être pas.",
+          "Vous n’avez pas tout porté seul : vous avez choisi l’aide et le repos. C’est plus facile tant qu’il reste un peu de force."
+        ],
+        [
+          "Vous avez rendu ce que vous avez reçu. Cela soulage, mais un inconnu peut occuper toute votre journée.",
+          "Vous n’avez pas riposté, mais c’est resté. Inutile de rapporter ces mots à la maison.",
+          "Vous n’avez pas pris cette impolitesse pour votre faute. Si cela va trop loin, vous pouvez partir."
+        ]
+      ]
     }
   }
 }

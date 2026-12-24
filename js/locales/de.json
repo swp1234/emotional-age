@@ -154,6 +154,74 @@
       "zodiac": {
         "name": "Sternzeichen-Kompatibilität"
       }
+    },
+    "reading": {
+      "title": "Wo es dich mehr trifft",
+      "note": "Jedes Gesicht ist der Durchschnitt deiner Antworten in solchen Situationen.",
+      "groups": [
+        "Bei Menschen, die dir nah sind",
+        "Wenn du mit jemandem aneinandergerätst",
+        "Wenn alles an dir hängt"
+      ],
+      "hot": [
+        "Von den dreien haben dich Menschen, die dir nah sind, am meisten getroffen. Je mehr Gefühl drinsteckt, desto größer die Reaktion.",
+        "Von den dreien haben dich Reibereien mit anderen am meisten getroffen. Der Schalter scheint das Gefühl zu sein, unfair behandelt oder übergangen zu werden.",
+        "Von den dreien hat es dich am meisten getroffen, etwas allein zu tragen. Vielleicht bist du mit dir strenger als mit anderen."
+      ],
+      "even": "Du hast in allen drei Situationen ähnlich reagiert. Vielleicht zählt deine Kraft an dem Tag mehr als die Person vor dir.",
+      "all": "Alle zehn Antworten lesen",
+      "lines": [
+        [
+          "Du hattest dich darauf gefreut, also kam zuerst die Wut. „Ich bin enttäuscht“ blieb vielleicht ungesagt.",
+          "Du hast weder „schon gut“ noch „ich bin sauer“ gesagt. Dein Freund weiß vielleicht nicht, dass du enttäuscht warst.",
+          "Du hast erst auf die Freundschaft geschaut, dann auf den Plan. Passiert es öfter, darfst du sagen, dass es wehtut."
+        ],
+        [
+          "Ein Satz über die Arbeit klang wie ein Satz über dich. Vor anderen ging der Schild schneller hoch.",
+          "Du hast Konter und Zustimmung erst einmal verschoben. Gut, um später unter vier Augen nachzufragen.",
+          "Du hast erst den Inhalt gehört, dann die Peinlichkeit. Was brauchbar ist, nimmst du mit."
+        ],
+        [
+          "Du hast die Stille mit schlechten Vermutungen gefüllt. Am schwersten ist hier das Warten selbst.",
+          "Es hat dich beschäftigt, aber du hast es nicht größer gemacht. Eine kleine Aufgabe nebenher würde helfen.",
+          "Du hast Zuneigung nicht am Antworttempo gemessen. So blieb dein Abend dein Abend."
+        ],
+        [
+          "Du hast dich länger beschuldigt, als du auf den Fehler geschaut hast. Was zu reparieren ist, wartet noch.",
+          "Es hat gestochen, aber du bist nicht zusammengebrochen. Leg fest, was zuerst dran ist, dann geht es weiter.",
+          "Du hast die Vorwürfe abgekürzt und angefangen zu reparieren. Den Fehler und dich hast du getrennt."
+        ],
+        [
+          "Fairness war dir wichtiger als die paar Minuten. Du hast recht, aber die Stimme ist vielleicht schneller oben als der Satz.",
+          "Es hat gestört, aber nicht genug, um einzugreifen. Du hast noch abgewogen, ob du etwas sagst.",
+          "Du hast dir die Kraft gespart. Wenn du es eilig hast, ist ein ruhiger Satz auch in Ordnung."
+        ],
+        [
+          "Es ist vorbei, aber die Neugier ist geblieben. Je länger du schaust, desto kürzer wird dein eigener Tag.",
+          "Es hat etwas bewegt, aber du hast nicht gegraben. Ganz egal ist es dir noch nicht.",
+          "Du hast die Neuigkeit dort gelassen, wo sie hingehört. Deine Geschichte ist schon eine Seite weiter."
+        ],
+        [
+          "In der Nachricht hast du zuerst gesehen, was dir fehlt. Neid zeigt dir, was du dir wünschst.",
+          "Freude und Neid waren beide da. Beides ist echt, nichts davon musst du verstecken.",
+          "Du hast dein Leben und das deines Freundes getrennt. Der Glückwunsch kam zuerst."
+        ],
+        [
+          "Reden schien sinnlos, also hast du zugemacht. Das Missverständnis bleibt, und der Frust kann wachsen.",
+          "Erklären oder nicht, das stand halb und halb. Einen Punkt klarzustellen reicht schon.",
+          "Bevor du „stimmt nicht“ gesagt hast, hast du überlegt, wie es ankam. Du sagst es lieber noch einmal, auch wenn es dauert."
+        ],
+        [
+          "Je schwerer es wurde, desto fester ging die Tür zu. Du wolltest Ruhe, aber dort kann es einsamer werden.",
+          "Du hast dich weder versteckt noch um Hilfe gebeten, du hast ausgehalten. Andere merken das vielleicht nicht.",
+          "Du hast nicht alles allein getragen, sondern Hilfe und Pause gewählt. Mit etwas Restkraft geht das leichter."
+        ],
+        [
+          "Du hast zurückgegeben, was du bekommen hast. Das tut gut, aber ein Fremder kann so deinen ganzen Tag füllen.",
+          "Du hast nicht zurückgeschlagen, aber es blieb hängen. Diese Worte musst du nicht mit nach Hause nehmen.",
+          "Du hast die Unhöflichkeit nicht auf dich bezogen. Geht es zu weit, darfst du einfach gehen."
+        ]
+      ]
     }
   }
 }

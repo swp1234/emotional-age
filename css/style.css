@@ -63,6 +63,20 @@ h1, h2 { font-family: var(--x-head); font-weight: var(--x-head-weight); line-hei
 .ea-moment h2, .ea-next h2 { margin-bottom: 10px; font-size: 1.4rem; }
 .ea-moment-row { display: grid; grid-template-columns: 68px 1fr; gap: 14px; align-items: start; }
 .ea-moment-row > div { min-width: 0; }
+.ea-why { margin-top: 12px; }
+.ea-why:empty { display: none; }
+.ea-places h2 { margin-bottom: 10px; font-size: 1.4rem; }
+.ea-places ul, .ea-all ol { margin: 0; padding: 0; list-style: none; }
+.ea-places li, .ea-all li { display: grid; grid-template-columns: 48px 1fr; gap: 12px; align-items: center; padding: 8px 0; }
+.ea-places li svg, .ea-all li svg { width: 48px; height: auto; }
+.ea-places .ea-small { margin-top: 8px; }
+.ea-all summary { min-height: 44px; display: flex; align-items: center; font-weight: 700; cursor: pointer; }
+.ea-all summary::after { content: '+'; margin-left: auto; font-size: 1.4rem; }
+.ea-all[open] summary::after { content: '−'; }
+.ea-all li { align-items: start; padding: 12px 0; border-top: 2px solid var(--ea-line); }
+.ea-all li > div, .ea-places li > span { min-width: 0; overflow-wrap: anywhere; }
+.ea-all li p { margin-top: 4px; }
+.ea-all li .ea-try { margin-top: 8px; font-weight: 700; }
 .ea-card .ea-tip { margin-top: 14px; padding: 12px; border: 2px solid #111; background: #FFF3B8; color: #111; }
 .ea-tip b { color: #111 !important; }
 

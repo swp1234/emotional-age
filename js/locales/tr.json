@@ -154,6 +154,74 @@
       "zodiac": {
         "name": "Burç Uyumu"
       }
+    },
+    "reading": {
+      "title": "Sizi en çok nerede sarstı",
+      "note": "Her yüz, o durumlardaki yanıtlarınızın ortalamasıdır.",
+      "groups": [
+        "Yakınlarınızla",
+        "Biriyle çatıştığınızda",
+        "Tek başınıza taşırken"
+      ],
+      "hot": [
+        "Üçü arasında sizi en çok yakınlarınız sarstı. Ne kadar çok değer verdiyseniz tepki de o kadar büyüdü.",
+        "Üçü arasında sizi en çok başkalarıyla çatışmak sarstı. Haksızlık ya da yok sayılma hissi düğmeniz gibi görünüyor.",
+        "Üçü arasında sizi en çok tek başınıza taşımak sarstı. Kendinize başkalarından daha sert davranıyor olabilirsiniz."
+      ],
+      "even": "Üç durumda da benzer tepki verdiniz. Karşınızda kimin olduğundan çok o günkü enerjinize bağlı olabilir.",
+      "all": "On yanıtın hepsini okuyun",
+      "lines": [
+        [
+          "Bu buluşmayı bekliyordunuz, bu yüzden önce öfke çıktı. “Üzüldüm” sözü söylenmeden kalmış olabilir.",
+          "Ne “önemli değil” dediniz ne de “kızdım”. Arkadaşınız üzüldüğünüzü bilmiyor olabilir.",
+          "Plandan önce arkadaşlığa baktınız. Sık tekrarlanırsa üzüldüğünüzü söyleyebilirsiniz."
+        ],
+        [
+          "İş için söylenen söz size söylenmiş gibi geldi. Başkalarının önünde kalkanı daha hızlı kaldırdınız.",
+          "Hem karşılık vermeyi hem kabul etmeyi ertelediniz. Sonra baş başa yeniden sormak için iyi bir yanıt.",
+          "Utançtan önce içeriği duydunuz. İşe yarayanı alıyorsunuz."
+        ],
+        [
+          "Yanıtsız geçen süreyi kötü tahminlerle doldurdunuz. Bu yanıtta en zoru beklemenin kendisi.",
+          "Aklınıza takıldı ama tahminleri büyütmediniz. O arada küçük bir işiniz olursa daha kolay geçer.",
+          "Sevgiyi yanıt hızıyla ölçmediniz. Böylece akşamınız size kaldı."
+        ],
+        [
+          "Hatadan çok kendinizi suçladınız. Düzeltilecek şey hâlâ orada duruyor.",
+          "Canınız yandı ama dağılmadınız. Önce neyi düzelteceğinize karar verince harekete geçebilirsiniz.",
+          "Suçlamayı kısa kesip düzeltmeye geçtiniz. Hatayı ve kendinizi ayrı tuttunuz."
+        ],
+        [
+          "Birkaç dakikadan çok adalet önemliydi. Haklısınız ama sesiniz sözünüzden önce yükselebilir.",
+          "Rahatsız oldunuz ama araya girecek kadar değil. Söyleyip söylememeyi hâlâ tartıyordunuz.",
+          "Enerjinizi başka şeye sakladınız. Aceleniz varsa sakin bir cümle de söyleyebilirsiniz."
+        ],
+        [
+          "Bitti ama merak kaldı. Baktıkça kendi gününüz kısalıyor.",
+          "İçiniz kıpırdadı ama kurcalamadınız. Henüz tamamen umursamaz değilsiniz.",
+          "Onun haberini ona bıraktınız. Sizin hikâyeniz çoktan sayfa çevirdi."
+        ],
+        [
+          "Arkadaşınızın haberinde önce sizde olmayanı gördünüz. Kıskançlık ne istediğinizi gösterir.",
+          "Sevinç ve kıskançlık bir aradaydı. İkisi de gerçek, hiçbirini saklamanız gerekmez.",
+          "Kendi payınızla arkadaşınızınkini ayrı tuttunuz. Önce tebrik geldi."
+        ],
+        [
+          "Konuşmak boşuna gibi geldi ve kapıyı kapattınız. Yanlış anlama kalır, sıkıntı büyüyebilir.",
+          "Açıklamakla açıklamamak arasında kaldınız. Tek bir noktayı düzeltmek yeter.",
+          "“Yanlış” demeden önce karşınızdakinin bunu nasıl duyduğunu düşündünüz. Zaman alsa da yeniden anlatırsınız."
+        ],
+        [
+          "Zorlaştıkça kapıyı daha sıkı kapattınız. Dinlenmek için çekildiniz ama orada daha yalnız hissedebilirsiniz.",
+          "Ne saklandınız ne yardım istediniz, dayandınız. Başkaları dayandığınızı fark etmeyebilir.",
+          "Hepsini tek başınıza taşımadınız, yardım ve dinlenmeyi seçtiniz. Hâlâ gücünüz varken daha kolay olur."
+        ],
+        [
+          "Size yapılanı geri verdiniz. Rahatlatır ama bir yabancı bütün gününüzü alabilir.",
+          "Karşılık vermediniz ama aklınızda kaldı. O sözü eve taşımanız gerekmez.",
+          "Kabalığı kendi suçunuz saymadınız. Sınır aşılırsa oradan ayrılabilirsiniz."
+        ]
+      ]
     }
   }
 }

@@ -146,6 +146,74 @@
       "zodiac": {
         "name": "Compatibilidad Zodiacal"
       }
+    },
+    "reading": {
+      "title": "Dónde te afecta más",
+      "note": "Cada cara es la media de tus respuestas en esas situaciones.",
+      "groups": [
+        "Con gente cercana",
+        "Cuando chocas con alguien",
+        "Cuando te toca a ti solo"
+      ],
+      "hot": [
+        "De los tres casos, la gente cercana es la que más te movió. Cuanto más cariño hay, más grande es la reacción.",
+        "De los tres casos, chocar con otros fue lo que más te movió. Sentir una injusticia o que te ignoran parece ser el interruptor.",
+        "De los tres casos, cargar con algo a solas fue lo que más te movió. Quizá seas más exigente contigo que con los demás."
+      ],
+      "even": "Reaccionaste de forma parecida en los tres casos. Quizá dependa más de tu energía ese día que de quién esté delante.",
+      "all": "Lee tus diez respuestas",
+      "lines": [
+        [
+          "Tenías ganas de ese plan, así que salió primero el enfado. El «me da pena» quizá se quedó sin decir.",
+          "No dijiste ni «no pasa nada» ni «me molesta». Puede que tu amigo no sepa que te dolió.",
+          "Miraste la amistad antes que el plan. Si se repite, también puedes decir que te duele."
+        ],
+        [
+          "Hablaban del trabajo y sonó como si hablaran de ti. Con gente delante, te cubriste más rápido.",
+          "Dejaste para luego tanto la réplica como el sí. Buena respuesta para volver a preguntar a solas.",
+          "Escuchaste el contenido antes que la vergüenza. Te quedas con lo que sirve."
+        ],
+        [
+          "Llenaste el silencio con malas ideas. Lo más duro de esta respuesta es la espera.",
+          "Te importaba, pero no alimentaste las ideas. Tener algo pequeño que hacer lo haría más fácil.",
+          "No mediste el cariño por la rapidez de la respuesta. Así tu tarde siguió siendo tuya."
+        ],
+        [
+          "Te culpaste más tiempo del que dedicaste al error. Lo que hay que arreglar sigue ahí.",
+          "Dolió, pero no te derrumbaste. Decide qué arreglar primero y podrás avanzar.",
+          "Acortaste la culpa y pasaste a arreglarlo. Separaste el error de quien eres."
+        ],
+        [
+          "La justicia importaba más que unos minutos. Tienes razón, pero la voz puede subir antes que las palabras.",
+          "Te molestó, pero no tanto como para intervenir. Aún estabas pensando si decir algo.",
+          "Guardaste la energía para otra cosa. Si vas con prisa, una frase tranquila también vale."
+        ],
+        [
+          "Se acabó, pero la curiosidad sigue. Cuanto más miras, más corto se hace tu día.",
+          "Algo se movió, pero no te pusiste a buscar. Todavía no te da igual del todo.",
+          "Dejaste sus noticias en su vida. Tu historia ya pasó de página."
+        ],
+        [
+          "En la noticia de tu amigo viste primero lo que tú no tienes. La envidia señala lo que quieres.",
+          "Había alegría y envidia a la vez. Las dos son reales, no hace falta esconder ninguna.",
+          "Separaste lo tuyo de lo suyo. La felicitación salió primero."
+        ],
+        [
+          "Parecía inútil hablar y cerraste la puerta. El malentendido se queda y la frustración puede crecer.",
+          "Dudabas entre explicarlo o no. Basta con aclarar un solo punto.",
+          "Antes de decir «no es así», pensaste cómo le había sonado. Prefieres repetirlo aunque lleve tiempo."
+        ],
+        [
+          "Cuanto peor iba, más cerrabas la puerta. Te apartaste para descansar, pero ahí puede haber más soledad.",
+          "Ni te escondiste ni pediste ayuda: aguantaste. Puede que los demás no lo noten.",
+          "No cargaste con todo: elegiste ayuda y descanso. Es más fácil cuando aún te queda algo de fuerza."
+        ],
+        [
+          "Devolviste lo que te dieron. Alivia, pero un desconocido puede quedarse con todo tu día.",
+          "No contestaste mal, pero se te quedó dentro. No hace falta llevarte esas palabras a casa.",
+          "No tomaste la grosería como culpa tuya. Si se pasa de la raya, puedes irte."
+        ]
+      ]
     }
   }
 }
