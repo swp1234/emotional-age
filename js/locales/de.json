@@ -21,27 +21,27 @@
     "child": {
       "name": "Emotionales Kind",
       "emoji": "😢",
-      "desc": "Deine Emotionen sitzen am Steuer! Wie ein Kind reagierst du, bevor du denkst. Gefuehle treffen hart und schnell, und du hast noch nicht gelernt, die emotionalen Wellen zu reiten. Die gute Nachricht? Bewusstsein ist der erste Schritt zum Wachstum!"
+      "desc": "Deine Emotionen sitzen am Steuer! Wie ein Kind reagierst du, bevor du denkst. Gefühle treffen hart und schnell, und du hast noch nicht gelernt, die emotionalen Wellen zu reiten. Die gute Nachricht? Bewusstsein ist der erste Schritt zum Wachstum!"
     },
     "teen": {
       "name": "Emotionaler Teenager",
       "emoji": "😖",
-      "desc": "Du lernst, deine Gefuehle zu managen, aber es ist noch in Arbeit. Manchmal klappt es gut, manchmal gewinnen die Emotionen. Du bist auf dem richtigen Weg — mach weiter!"
+      "desc": "Du lernst, deine Gefühle zu managen, aber es ist noch in Arbeit. Manchmal klappt es gut, manchmal gewinnen die Emotionen. Du bist auf dem richtigen Weg — mach weiter!"
     },
     "young": {
       "name": "Emotionaler junger Erwachsener",
       "emoji": "😊",
-      "desc": "Du entwickelst echte emotionale Intelligenz! Meist kannst du deine Gefuehle managen, Empathie zeigen und Konflikte mit einer gewissen Reife bewaeltigen. Du baust Werkzeuge fuer tiefere Verbindungen!"
+      "desc": "Du entwickelst echte emotionale Intelligenz! Meist kannst du deine Gefühle managen, Empathie zeigen und Konflikte mit einer gewissen Reife bewältigen. Du baust Werkzeuge für tiefere Verbindungen!"
     },
     "mature": {
       "name": "Emotional Reif",
       "emoji": "🧘",
-      "desc": "Du hast ein schoenes Gleichgewicht erreicht. Du verstehst deine Emotionen, setzt gesunde Grenzen und gehst mit Empathie und Weisheit durchs Leben. Menschen fuehlen sich sicher in deiner Naehe."
+      "desc": "Du hast ein schönes Gleichgewicht erreicht. Du verstehst deine Emotionen, setzt gesunde Grenzen und gehst mit Empathie und Weisheit durchs Leben. Menschen fühlen sich sicher in deiner Nähe."
     },
     "elder": {
       "name": "Emotionaler Weiser",
       "emoji": "🧓",
-      "desc": "Du besitzt tiefe emotionale Weisheit, die aus echter innerer Arbeit kommt. Du navigierst die Stuerme des Lebens mit Anmut, schaffst Raum fuer andere ohne dich selbst zu verlieren und verwandelst Schmerz in Wachstum. Du bist ein seltenes Licht."
+      "desc": "Du besitzt tiefe emotionale Weisheit, die aus echter innerer Arbeit kommt. Du navigierst die Stürme des Lebens mit Anmut, schaffst Raum für andere ohne dich selbst zu verlieren und verwandelst Schmerz in Wachstum. Du bist ein seltenes Licht."
     }
   },
   "result": {

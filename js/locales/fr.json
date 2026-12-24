@@ -1,16 +1,16 @@
 {
   "meta": {
-    "title": "Test d'Age Emotionnel | DopaBrain",
-    "description": "Decouvrez votre age emotionnel ! 12 questions pour mesurer votre maturite emotionnelle, empathie et conscience de soi."
+    "title": "Test d'Âge Émotionnel | DopaBrain",
+    "description": "Découvrez votre âge émotionnel ! 12 questions pour mesurer votre maturité émotionnelle, empathie et conscience de soi."
   },
   "a11y": {
     "skip": "Aller au contenu"
   },
   "app": {
-    "title": "Test d'Age Emotionnel",
-    "subtitle": "Quel age a votre coeur ?",
-    "description": "Repondez a 12 questions sur la regulation emotionnelle, l'empathie et la conscience de soi pour decouvrir votre veritable age emotionnel.",
-    "start": "Decouvrir Mon Age Emotionnel"
+    "title": "Test d'Âge Émotionnel",
+    "subtitle": "Quel âge a votre cœur ?",
+    "description": "Répondez à 12 questions sur la régulation émotionnelle, l'empathie et la conscience de soi pour découvrir votre véritable âge émotionnel.",
+    "start": "Découvrir Mon Âge Émotionnel"
   },
   "quiz": {
     "progress": "{current} / {total}",
@@ -19,33 +19,33 @@
   },
   "tiers": {
     "child": {
-      "name": "Enfant Emotionnel",
+      "name": "Enfant Émotionnel",
       "emoji": "😢",
-      "desc": "Vos emotions sont au volant ! Comme un enfant, vous reagissez avant de reflechir. Les sentiments frappent fort et vite, et vous n'avez pas encore appris a surfer les vagues emotionnelles. La bonne nouvelle ? La prise de conscience est le premier pas !"
+      "desc": "Vos émotions sont au volant ! Comme un enfant, vous réagissez avant de réfléchir. Les sentiments frappent fort et vite, et vous n'avez pas encore appris à surfer les vagues émotionnelles. La bonne nouvelle ? La prise de conscience est le premier pas !"
     },
     "teen": {
-      "name": "Adolescent Emotionnel",
+      "name": "Adolescent Émotionnel",
       "emoji": "😖",
-      "desc": "Vous apprenez a gerer vos sentiments, mais c'est encore en cours. Parfois vous gerez bien, d'autres fois les emotions prennent le dessus. Vous etes sur la bonne voie — continuez !"
+      "desc": "Vous apprenez à gérer vos sentiments, mais c'est encore en cours. Parfois vous gérez bien, d'autres fois les émotions prennent le dessus. Vous êtes sur la bonne voie — continuez !"
     },
     "young": {
-      "name": "Jeune Adulte Emotionnel",
+      "name": "Jeune Adulte Émotionnel",
       "emoji": "😊",
-      "desc": "Vous developpez une vraie intelligence emotionnelle ! Vous pouvez generalement gerer vos sentiments, montrer de l'empathie et gerer les conflits avec une certaine maturite. Vous construisez des outils pour des connexions plus profondes !"
+      "desc": "Vous développez une vraie intelligence émotionnelle ! Vous pouvez généralement gérer vos sentiments, montrer de l'empathie et gérer les conflits avec une certaine maturité. Vous construisez des outils pour des connexions plus profondes !"
     },
     "mature": {
-      "name": "Emotionnellement Mature",
+      "name": "Émotionnellement Mature",
       "emoji": "🧘",
-      "desc": "Vous avez atteint un bel equilibre. Vous comprenez vos emotions, etablissez des limites saines et abordez la vie avec empathie et sagesse. Les gens se sentent en securite pres de vous."
+      "desc": "Vous avez atteint un bel équilibre. Vous comprenez vos émotions, établissez des limites saines et abordez la vie avec empathie et sagesse. Les gens se sentent en sécurité près de vous."
     },
     "elder": {
-      "name": "Sage Emotionnel",
+      "name": "Sage Émotionnel",
       "emoji": "🧓",
-      "desc": "Vous possedez une profonde sagesse emotionnelle qui vient d'un vrai travail interieur. Vous naviguez les tempetes de la vie avec grace, creez de l'espace pour les autres sans vous perdre et transformez la douleur en croissance. Vous etes une lumiere rare."
+      "desc": "Vous possédez une profonde sagesse émotionnelle qui vient d'un vrai travail intérieur. Vous naviguez les tempêtes de la vie avec grâce, créez de l'espace pour les autres sans vous perdre et transformez la douleur en croissance. Vous êtes une lumière rare."
     }
   },
   "result": {
-    "title": "Votre Age Emotionnel",
+    "title": "Votre Âge Émotionnel",
     "yearsOld": "ans",
     "retake": "Refaire le Test",
     "moreTests": "Explorer plus",
@@ -63,19 +63,19 @@
     "futureSelf": "Moi Futur"
   },
   "radar": {
-    "regulation": "Regulation",
+    "regulation": "Régulation",
     "empathy": "Empathie",
     "conflict": "Conflit",
     "awareness": "Conscience",
-    "vulnerability": "Vulnerabilite",
+    "vulnerability": "Vulnérabilité",
     "boundaries": "Limites"
   },
   "share": {
-    "title": "Partagez Votre Resultat",
-    "text": "Mon age emotionnel est de {age} ans ! Je suis \"{tier}\" 😢 Decouvre le tien :",
+    "title": "Partagez Votre Résultat",
+    "text": "Mon âge émotionnel est de {age} ans ! Je suis \"{tier}\" 😢 Découvre le tien :",
     "twitter": "Partager sur X",
     "copyUrl": "Copier le Lien",
-    "copied": "Copie !",
+    "copied": "Copié !",
     "downloadCard": "Enregistrer carte"
   },
   "nav": {
