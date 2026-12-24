@@ -1,66 +1,20 @@
 {
   "meta": {
-    "title": "Test d'Âge Émotionnel | DopaBrain",
-    "description": "Découvrez votre âge émotionnel ! 12 questions pour mesurer votre maturité émotionnelle, empathie et conscience de soi."
+    "title": "Test d’âge émotionnel | DopaBrain",
+    "description": "Dix moments du quotidien, un geste pour chacun. Découvrez l’âge de vos émotions aujourd’hui."
   },
   "a11y": {
     "skip": "Aller au contenu"
   },
   "app": {
-    "title": "Test d'Âge Émotionnel",
-    "subtitle": "Quel âge a votre cœur ?",
-    "description": "Répondez à 12 questions sur la régulation émotionnelle, l'empathie et la conscience de soi pour découvrir votre véritable âge émotionnel.",
-    "start": "Découvrir Mon Âge Émotionnel"
-  },
-  "quiz": {
-    "progress": "{current} / {total}",
-    "next": "Suivant",
-    "finish": "Voir mon résultat"
-  },
-  "tiers": {
-    "child": {
-      "name": "Enfant Émotionnel",
-      "emoji": "😢",
-      "desc": "Vos émotions sont au volant ! Comme un enfant, vous réagissez avant de réfléchir. Les sentiments frappent fort et vite, et vous n'avez pas encore appris à surfer les vagues émotionnelles. La bonne nouvelle ? La prise de conscience est le premier pas !"
-    },
-    "teen": {
-      "name": "Adolescent Émotionnel",
-      "emoji": "😖",
-      "desc": "Vous apprenez à gérer vos sentiments, mais c'est encore en cours. Parfois vous gérez bien, d'autres fois les émotions prennent le dessus. Vous êtes sur la bonne voie — continuez !"
-    },
-    "young": {
-      "name": "Jeune Adulte Émotionnel",
-      "emoji": "😊",
-      "desc": "Vous développez une vraie intelligence émotionnelle ! Vous pouvez généralement gérer vos sentiments, montrer de l'empathie et gérer les conflits avec une certaine maturité. Vous construisez des outils pour des connexions plus profondes !"
-    },
-    "mature": {
-      "name": "Émotionnellement Mature",
-      "emoji": "🧘",
-      "desc": "Vous avez atteint un bel équilibre. Vous comprenez vos émotions, établissez des limites saines et abordez la vie avec empathie et sagesse. Les gens se sentent en sécurité près de vous."
-    },
-    "elder": {
-      "name": "Sage Émotionnel",
-      "emoji": "🧓",
-      "desc": "Vous possédez une profonde sagesse émotionnelle qui vient d'un vrai travail intérieur. Vous naviguez les tempêtes de la vie avec grâce, créez de l'espace pour les autres sans vous perdre et transformez la douleur en croissance. Vous êtes une lumière rare."
-    }
+    "title": "Test d’âge émotionnel",
+    "lead": "Dix moments du quotidien. Touchez le visage qui vous ressemble.",
+    "start": "Commencer"
   },
   "result": {
     "title": "Votre Âge Émotionnel",
     "yearsOld": "ans",
-    "retake": "Refaire le Test",
-    "moreTests": "Explorer plus",
-    "spectrumLeft": "Réactif",
-    "spectrumRight": "Sage"
-  },
-  "related": {
-    "mentalAge": "Âge Mental",
-    "eqTest": "Test QE",
-    "emotionIceberg": "Iceberg Émotionnel",
-    "hspTest": "Test HSP",
-    "soulAge": "Âge de l’Âme",
-    "stressCheck": "Bilan de Stress",
-    "attachmentStyle": "Style d’Attachement",
-    "futureSelf": "Moi Futur"
+    "retake": "Refaire le Test"
   },
   "radar": {
     "regulation": "Régulation",
@@ -71,44 +25,26 @@
     "boundaries": "Limites"
   },
   "share": {
-    "title": "Partagez Votre Résultat",
-    "text": "Mon âge émotionnel est de {age} ans ! Je suis \"{tier}\" 😢 Découvre le tien :",
-    "twitter": "Partager sur X",
-    "copyUrl": "Copier le Lien",
-    "copied": "Copié !",
-    "downloadCard": "Enregistrer carte"
+    "copied": "Copié !"
   },
   "nav": {
     "back": "DopaBrain Accueil"
   },
-  "engage": {
-    "result1": "Âge émotionnel 15 — Impulsif",
-    "result2": "Âge émotionnel 30 — En évolution",
-    "result3": "Âge émotionnel 55 — Calme et équilibré",
-    "result4": "Âge émotionnel 75+ — Très serein"
-  },
   "about": {
     "toggle": "À propos du test d’âge émotionnel",
-    "heading1": "Comment fonctionne le test",
-    "text1": "Vous voyez 10 situations du quotidien. Pour chacune, un curseur permet de choisir un point entre deux réactions opposées ; ces 10 points donnent un « âge émotionnel » pour s’amuser.",
-    "heading2": "Ce que signifie le résultat",
+    "text1": "Vous voyez 10 situations du quotidien et choisissez un visage parmi cinq, du plus énervé au plus calme. Les 10 visages deviennent, pour le plaisir, un « âge émotionnel ».",
     "text2": "Le nombre résume seulement vos 10 choix du jour. Il ne mesure pas la maturité et n’est pas une évaluation psychologique ; servez-vous-en pour réfléchir à vos réactions.",
-    "boundary": "Ce test est conçu pour l'introspection et la prise de conscience émotionnelle. Il ne remplace pas une évaluation psychologique clinique.",
-    "faqTitle": "Foire Aux Questions (FAQ)",
-    "faq4Q": "Q: Mes réponses ou mon profil sont-ils stockés ?",
-    "faq4A": "A: Non, jamais. Toutes les données sont calculées localement et restent strictement confidentielles dans votre navigateur.",
-    "reviewDate": "Revue Éditoriale : Novembre 2026",
-    "reviewTeam": "Rédaction DopaBrain"
+    "faq4Q": "Mes réponses sont-elles enregistrées ?",
+    "faq4A": "Non. Vos réponses restent sur cette page et ne sont envoyées nulle part."
   },
   "curated": {
-    "badge": "LECTURES MATURITÉ ÉMOTIONNELLE",
     "title": "Renforcer votre régulation émotionnelle",
     "book1Title": "L’Intelligence émotionnelle",
     "book1Desc": "Daniel Goleman • Science clé sur la conscience de soi et la maîtrise de soi.",
     "book2Title": "L’Atlas du cœur (Atlas of the Heart)",
     "book2Desc": "Brené Brown • Des mots précis pour naviguer les émotions complexes.",
-    "readPill": "Voir le livre ↗",
-    "disclosure": "Lectures choisies sur l’intelligence émotionnelle. Liens par région (dopabrain-20)."
+    "cta": "Voir le livre",
+    "disclosure": "Lien affilié : En tant que Partenaire Amazon, DopaBrain réalise un bénéfice sur les achats éligibles."
   },
   "scenarios": {
     "s1": {
@@ -162,10 +98,62 @@
       "right": "Avoir de l’empathie — il passe peut-être une mauvaise journée"
     }
   },
-  "nextStep": {
-    "label": "Prochaine étape recommandée",
-    "title": "Test d’Hypersensibilité HSP",
-    "desc": "Découvrez en 3 minutes comment votre sensibilité façonne vos réactions.",
-    "cta": "Faire le test HSP →"
+  "v2": {
+    "calm": "Votre moment le plus calme",
+    "hot": "Là où vous vous enflammez",
+    "tip": "À essayer la prochaine fois",
+    "middle": "Vous êtes au milieu les dix fois. Peu de choses vous énervent, et peu vous laissent tout à fait calme.",
+    "count": "Côté calme : {n} sur 10",
+    "share": "Test d’âge émotionnel: Dix moments du quotidien, un geste pour chacun. Découvrez l’âge de vos émotions aujourd’hui.",
+    "names": [
+      "Enfant tonnerre",
+      "Ado à la batterie",
+      "Âme d’exploration",
+      "Main sûre à la barre",
+      "Maison de thé"
+    ],
+    "descs": [
+      "Vos émotions arrivent les premières et frappent fort à la porte. On sait toujours ce que vous ressentez.",
+      "Vous ressentez beaucoup, puis vous réfléchissez. Une minute de silence vous aide plus que quiconque.",
+      "Vous connaissez la réponse calme et l’utilisez une fois sur deux. Le reste fait de bonnes histoires.",
+      "Vous sentez la chaleur monter avant de parler. Vos amis vous appellent quand tout va mal.",
+      "Peu de choses vous ébranlent. Dites-le quand même quand quelque chose fait mal."
+    ],
+    "tips": [
+      "Dites « Je m’en réjouissais », puis choisissez une autre date.",
+      "Posez une seule question : « Que changeriez-vous ? »",
+      "Laissez le téléphone dans une autre pièce trente minutes.",
+      "Notez la prochaine petite étape et ne faites qu’elle.",
+      "Dites une fois, d’une voix normale : « La file commence là-bas. »",
+      "Masquez ce compte pendant un mois.",
+      "Félicitez d’abord. Notez ensuite ce que vous voulez pour vous.",
+      "Commencez par « Je voulais dire » et tenez-vous à une phrase.",
+      "Rayez une chose de la liste du jour et dites à quelqu’un que vous avez besoin de repos.",
+      "Expirez lentement une fois, puis continuez votre chemin."
+    ],
+    "back": "Question précédente",
+    "send": "Envoyer le test à des amis",
+    "save": "Enregistrer en image",
+    "hold": "Appuyez longuement sur l’image pour l’enregistrer.",
+    "close": "Fermer",
+    "next": "Essayez ensuite",
+    "theme": "Clair ou sombre",
+    "lang": "Changer de langue",
+    "noCopy": "Le lien n’a pas été copié. Copiez l’adresse du navigateur.",
+    "tests": {
+      "soul": {
+        "name": "Test d'Âge de l'Âme",
+        "line": "Quel âge a votre âme?"
+      },
+      "attachment": {
+        "name": "Style d'Attachement"
+      },
+      "animal": {
+        "name": "Test de Personnalité Animale"
+      },
+      "zodiac": {
+        "name": "Compatibilité Astrologique"
+      }
+    }
   }
 }

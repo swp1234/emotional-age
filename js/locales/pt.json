@@ -1,20 +1,15 @@
 {
   "meta": {
-    "title": "Teste de Idade Emocional | DopaBrain",
-    "description": "Quão maduro emocionalmente você é? Arraste os controles em 10 cenários reais para descobrir sua verdadeira idade emocional."
+    "title": "Teste de idade emocional | DopaBrain",
+    "description": "Dez momentos do dia a dia, um toque em cada. Veja que idade suas emoções têm hoje."
   },
   "a11y": {
     "skip": "Pular para o conteúdo"
   },
   "app": {
-    "title": "Teste de Idade Emocional",
-    "subtitle": "Quantos anos tem seu coração?",
-    "description": "Arraste o controle entre duas reações em 10 cenários emocionais para descobrir sua verdadeira idade emocional.",
-    "start": "Descobrir Minha Idade Emocional"
-  },
-  "quiz": {
-    "next": "Próximo",
-    "finish": "Ver Meu Resultado"
+    "title": "Teste de idade emocional",
+    "lead": "Dez momentos do dia a dia. Toque no rosto que mais combina com você.",
+    "start": "Começar"
   },
   "scenarios": {
     "s1": {
@@ -68,95 +63,89 @@
       "right": "Sentir empatia — talvez esteja tendo um dia ruim"
     }
   },
-  "tiers": {
-    "child": {
-      "name": "Criança Emocional",
-      "emoji": "😢",
-      "desc": "Suas emoções estão no volante! Como uma criança, você reage antes de pensar. Os sentimentos chegam fortes e rápidos. A boa notícia? Consciência é o primeiro passo para o crescimento."
-    },
-    "teen": {
-      "name": "Adolescente Emocional",
-      "emoji": "😖",
-      "desc": "Você está aprendendo a gerenciar seus sentimentos, mas ainda é um trabalho em andamento. Às vezes lida bem, outras vezes as emoções levam a melhor."
-    },
-    "young": {
-      "name": "Jovem Adulto Emocional",
-      "emoji": "😊",
-      "desc": "Você está desenvolvendo inteligência emocional real! Geralmente consegue gerenciar seus sentimentos, mostrar empatia e lidar com conflitos com maturidade crescente."
-    },
-    "mature": {
-      "name": "Emocionalmente Maduro",
-      "emoji": "🧘",
-      "desc": "Você alcançou um belo equilíbrio. Compreende suas emoções, estabelece limites saudáveis e aborda a vida com empatia e sabedoria."
-    },
-    "elder": {
-      "name": "Sábio Emocional",
-      "emoji": "🧓",
-      "desc": "Você possui profunda sabedoria emocional. Navega pelas tempestades da vida com graça, dá espaço aos outros sem se perder, e transforma dor em crescimento."
-    }
-  },
   "result": {
     "title": "Sua Idade Emocional",
     "yearsOld": "anos",
-    "retake": "Refazer Teste",
-    "spectrumLeft": "Reativo",
-    "spectrumRight": "Sábio",
-    "moreTests": "Explorar mais"
-  },
-  "related": {
-    "mentalAge": "Idade Mental",
-    "eqTest": "Teste de QE",
-    "emotionIceberg": "Iceberg Emocional",
-    "hspTest": "Teste HSP",
-    "soulAge": "Idade da Alma",
-    "stressCheck": "Teste de Estresse",
-    "attachmentStyle": "Estilo de Apego",
-    "futureSelf": "Eu do Futuro"
+    "retake": "Refazer Teste"
   },
   "share": {
-    "title": "Compartilhe Seu Resultado",
-    "text": "Minha idade emocional é {age} anos! Sou \"{tier}\" 😢 Descubra a sua:",
-    "twitter": "Compartilhar no X",
-    "copyUrl": "Copiar Link",
-    "copied": "Copiado!",
-    "downloadCard": "Salvar cartão"
+    "copied": "Copiado!"
   },
   "nav": {
     "back": "DopaBrain Início"
   },
-  "engage": {
-    "result1": "Idade emocional 15 — Impulsiva",
-    "result2": "Idade emocional 30 — Em crescimento",
-    "result3": "Idade emocional 55 — Serena e equilibrada",
-    "result4": "Idade emocional 75+ — Muito tranquila"
-  },
   "about": {
     "toggle": "Sobre o teste de idade emocional",
-    "heading1": "Como funciona",
-    "text1": "São 10 situações do dia a dia. Em cada uma, você escolhe com um controle um ponto entre duas reações opostas; os 10 pontos viram uma “idade emocional” de brincadeira.",
-    "heading2": "O que o resultado significa",
+    "text1": "Você vê 10 situações do dia a dia e escolhe um de cinco rostos, do mais irritado ao mais calmo. Os 10 rostos viram, por diversão, uma “idade emocional”.",
     "text2": "O número só resume suas 10 escolhas de hoje. Não mede maturidade nem é avaliação psicológica; use-o para pensar em como você reage.",
-    "boundary": "Esta avaliação é uma ferramenta educativa de autoconhecimento e não substitui diagnósticos clínicos psicológicos.",
-    "faqTitle": "Perguntas Frequentes (FAQ)",
-    "faq4Q": "Q: As minhas respostas ou resultados são enviados a servidores?",
-    "faq4A": "A: Nunca. Todo o cálculo é realizado localmente no seu dispositivo através do navegador.",
-    "reviewDate": "Revisão Editorial: Novembro 2026",
-    "reviewTeam": "Redação do DopaBrain"
+    "faq4Q": "Minhas respostas ficam salvas?",
+    "faq4A": "Não. Suas respostas ficam nesta página e não são enviadas a lugar nenhum."
   },
   "curated": {
-    "badge": "LEITURA SOBRE MATURIDADE EMOCIONAL",
     "title": "Desenvolva regulação emocional sólida",
     "book1Title": "Inteligência Emocional",
     "book1Desc": "Daniel Goleman • Ciência essencial sobre autoconsciência e autocontrole.",
     "book2Title": "Atlas do Coração (Atlas of the Heart)",
     "book2Desc": "Brené Brown • Linguagem clara para lidar com emoções complexas.",
-    "readPill": "Ver livro ↗",
-    "disclosure": "Leituras curadas de inteligência emocional. Links por região (dopabrain-20)."
+    "cta": "Ver Livro",
+    "disclosure": "Divulgação de afiliados: Como Associado da Amazon, o DopaBrain pode ganhar com compras qualificadas."
   },
-  "nextStep": {
-    "label": "Próximo passo recomendado",
-    "title": "Teste de Alta Sensibilidade HSP",
-    "desc": "Descubra em 3 minutos como sua sensibilidade molda suas reações diárias.",
-    "cta": "Fazer Teste HSP →"
+  "v2": {
+    "calm": "Seu momento mais calmo",
+    "hot": "Onde você esquenta",
+    "tip": "Tente isto da próxima vez",
+    "middle": "Você ficou no meio nas dez vezes. Pouca coisa tira você do sério e pouca coisa deixa você em calma total.",
+    "count": "Lado calmo: {n} de 10",
+    "share": "Teste de idade emocional: Dez momentos do dia a dia, um toque em cada. Veja que idade suas emoções têm hoje.",
+    "names": [
+      "Criança Trovão",
+      "Adolescente na bateria",
+      "Espírito explorador",
+      "Capitania serena",
+      "Casa de chá"
+    ],
+    "descs": [
+      "Suas emoções chegam primeiro e batem forte na porta. As pessoas sempre sabem o que você sente.",
+      "Você sente muito agora e pensa depois. Um minuto de silêncio ajuda você mais do que ninguém.",
+      "Você conhece a resposta calma e a usa metade das vezes. A outra metade rende boas histórias.",
+      "Você percebe o calor antes de falar. Os amigos ligam para você quando algo dá errado.",
+      "Pouca coisa abala você. Mesmo assim, fale quando algo doer."
+    ],
+    "tips": [
+      "Diga “eu queria muito ir” e marque outra data.",
+      "Faça só uma pergunta: “Que parte você mudaria?”",
+      "Deixe o celular em outro cômodo por trinta minutos.",
+      "Escreva o próximo passo pequeno e faça só isso.",
+      "Diga uma vez, com voz normal: “A fila começa ali”.",
+      "Silencie a conta por um mês.",
+      "Dê os parabéns primeiro. Depois escreva o que você quer para si.",
+      "Comece com “O que eu quis dizer foi” e use uma frase só.",
+      "Risque uma coisa da lista de hoje e conte a alguém que está sem energia.",
+      "Solte o ar devagar uma vez e siga em frente."
+    ],
+    "back": "Pergunta anterior",
+    "send": "Enviar o teste a amigos",
+    "save": "Salvar como imagem",
+    "hold": "Toque e segure a imagem para salvar.",
+    "close": "Fechar",
+    "next": "Experimente um destes",
+    "theme": "Alternar claro e escuro",
+    "lang": "Mudar idioma",
+    "noCopy": "O link não foi copiado. Copie o endereço do navegador.",
+    "tests": {
+      "soul": {
+        "name": "Teste de Idade da Alma",
+        "line": "Quantos anos tem sua alma?"
+      },
+      "attachment": {
+        "name": "Estilo de Apego"
+      },
+      "animal": {
+        "name": "Teste de Personalidade Animal"
+      },
+      "zodiac": {
+        "name": "Compatibilidade Zodiacal"
+      }
+    }
   }
 }

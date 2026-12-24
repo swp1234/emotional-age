@@ -1,20 +1,15 @@
 {
   "meta": {
-    "title": "Test de Edad Emocional | DopaBrain",
-    "description": "¿Qué tan maduro emocionalmente eres? Arrastra los controles en 10 escenarios reales para descubrir tu verdadera edad emocional."
+    "title": "Test de edad emocional | DopaBrain",
+    "description": "Diez momentos cotidianos, un toque en cada uno. Descubre qué edad tienen hoy tus emociones."
   },
   "a11y": {
     "skip": "Saltar al contenido"
   },
   "app": {
-    "title": "Test de Edad Emocional",
-    "subtitle": "¿Cuántos años tiene tu corazón?",
-    "description": "Arrastra el control deslizante entre dos reacciones en 10 escenarios emocionales para descubrir tu verdadera edad emocional.",
-    "start": "Descubrir Mi Edad Emocional"
-  },
-  "quiz": {
-    "next": "Siguiente",
-    "finish": "Ver Mi Resultado"
+    "title": "Test de edad emocional",
+    "lead": "Diez momentos cotidianos. Toca la cara que más se parece a ti.",
+    "start": "Empezar"
   },
   "scenarios": {
     "s1": {
@@ -68,95 +63,89 @@
       "right": "Sentir empatía — quizá tenga un mal día"
     }
   },
-  "tiers": {
-    "child": {
-      "name": "Niño Emocional",
-      "emoji": "😢",
-      "desc": "¡Tus emociones están al volante! Como un niño, reaccionas antes de pensar. Los sentimientos llegan fuertes y rápidos. ¿La buena noticia? La conciencia es el primer paso hacia el crecimiento."
-    },
-    "teen": {
-      "name": "Adolescente Emocional",
-      "emoji": "😖",
-      "desc": "Estás aprendiendo a manejar tus sentimientos, pero aún es un trabajo en progreso. A veces lo manejas bien, otras veces las emociones te superan."
-    },
-    "young": {
-      "name": "Joven Adulto Emocional",
-      "emoji": "😊",
-      "desc": "¡Estás desarrollando inteligencia emocional real! Generalmente puedes manejar tus sentimientos, mostrar empatía y manejar conflictos con creciente madurez."
-    },
-    "mature": {
-      "name": "Emocionalmente Maduro",
-      "emoji": "🧘",
-      "desc": "Has alcanzado un hermoso equilibrio. Comprendes tus emociones, estableces límites saludables y abordas la vida con empatía y sabiduría."
-    },
-    "elder": {
-      "name": "Sabio Emocional",
-      "emoji": "🧓",
-      "desc": "Posees una profunda sabiduría emocional. Navegas las tormentas de la vida con gracia, das espacio a otros sin perderte a ti mismo, y transformas el dolor en crecimiento."
-    }
-  },
   "result": {
     "title": "Tu Edad Emocional",
     "yearsOld": "años",
-    "retake": "Repetir Test",
-    "spectrumLeft": "Reactivo",
-    "spectrumRight": "Sabio",
-    "moreTests": "Explorar más"
-  },
-  "related": {
-    "mentalAge": "Edad Mental",
-    "eqTest": "Test de EQ",
-    "emotionIceberg": "Iceberg Emocional",
-    "hspTest": "Test HSP",
-    "soulAge": "Edad del Alma",
-    "stressCheck": "Test de Estrés",
-    "attachmentStyle": "Estilo de Apego",
-    "futureSelf": "Yo Futuro"
+    "retake": "Repetir Test"
   },
   "share": {
-    "title": "Comparte Tu Resultado",
-    "text": "¡Mi edad emocional es {age} años! Soy \"{tier}\" 😢 Descubre la tuya:",
-    "twitter": "Compartir en X",
-    "copyUrl": "Copiar Enlace",
-    "copied": "¡Copiado!",
-    "downloadCard": "Guardar tarjeta"
+    "copied": "¡Copiado!"
   },
   "nav": {
     "back": "DopaBrain Inicio"
   },
-  "engage": {
-    "result1": "Edad emocional 15 — Impulsiva",
-    "result2": "Edad emocional 30 — En crecimiento",
-    "result3": "Edad emocional 55 — Serena y equilibrada",
-    "result4": "Edad emocional 75+ — Muy tranquila"
-  },
   "about": {
     "toggle": "Sobre el test de edad emocional",
-    "heading1": "Cómo funciona",
-    "text1": "Verás 10 situaciones cotidianas. En cada una eliges con un control deslizante un punto entre dos reacciones opuestas; los 10 puntos se convierten en una «edad emocional» de entretenimiento.",
-    "heading2": "Qué significa el resultado",
+    "text1": "Ves 10 situaciones cotidianas y eliges una de cinco caras, de la más encendida a la más tranquila. Las 10 caras se convierten, por diversión, en una «edad emocional».",
     "text2": "El número solo resume tus 10 elecciones de hoy. No mide tu madurez ni es una evaluación psicológica; úsalo para pensar en cómo reaccionas.",
-    "boundary": "Esta evaluación es un marco educativo de autorreflexión y no sustituye evaluaciones diagnósticas clínicas o psiquiátricas.",
-    "faqTitle": "Preguntas Frecuentes (FAQ)",
-    "faq4Q": "Q: ¿Se guardan mis respuestas o resultados?",
-    "faq4A": "A: En absoluto. Todo el procesamiento se realiza 100% de forma local en su navegador.",
-    "reviewDate": "Revisión Editorial: Noviembre 2026",
-    "reviewTeam": "Redacción de DopaBrain"
+    "faq4Q": "¿Se guardan mis respuestas?",
+    "faq4A": "No. Tus respuestas se quedan en esta página y no se envían a ningún sitio."
   },
   "curated": {
-    "badge": "LECTURA SOBRE MADUREZ EMOCIONAL",
     "title": "Fortalece tu regulación emocional",
     "book1Title": "Inteligencia Emocional",
     "book1Desc": "Daniel Goleman • Ciencia clave sobre autoconciencia y control de impulsos.",
     "book2Title": "Atlas del Corazón (Atlas of the Heart)",
     "book2Desc": "Brené Brown • Lenguaje práctico para navegar emociones complejas.",
-    "readPill": "Ver libro ↗",
-    "disclosure": "Lecturas curadas de educación emocional. Enlaces adaptados por región (dopabrain-20)."
+    "cta": "Ver Libro",
+    "disclosure": "Divulgación de afiliados: Como Afiliado de Amazon, DopaBrain puede ganar ingresos por compras elegibles."
   },
-  "nextStep": {
-    "label": "Siguiente paso recomendado",
-    "title": "Test de Alta Sensibilidad HSP",
-    "desc": "Descubre en 3 minutos cómo influye tu sensibilidad sensorial y emocional.",
-    "cta": "Hacer Test HSP →"
+  "v2": {
+    "calm": "Tu momento más tranquilo",
+    "hot": "Donde te enciendes",
+    "tip": "Prueba esto la próxima vez",
+    "middle": "Elegiste el centro las diez veces. Pocas cosas te alteran y pocas te dejan en calma total.",
+    "count": "Lado tranquilo: {n} de 10",
+    "share": "Test de edad emocional: Diez momentos cotidianos, un toque en cada uno. Descubre qué edad tienen hoy tus emociones.",
+    "names": [
+      "Peque Trueno",
+      "Adolescente a la batería",
+      "Espíritu explorador",
+      "Capitanía serena",
+      "Casa de té"
+    ],
+    "descs": [
+      "Tus emociones llegan primero y llaman fuerte a la puerta. La gente siempre sabe lo que sientes.",
+      "Primero sientes mucho y luego lo piensas. Un minuto de silencio te ayuda más que a nadie.",
+      "Conoces la respuesta tranquila y la usas la mitad de las veces. La otra mitad da buenas historias.",
+      "Notas el calor antes de hablar. Tus amigos te llaman cuando algo sale mal.",
+      "Pocas cosas te mueven. Aun así, dilo cuando algo te duela."
+    ],
+    "tips": [
+      "Di «me hacía ilusión» y elige otra fecha.",
+      "Haz una sola pregunta: «¿Qué parte cambiarías?».",
+      "Deja el móvil en otra habitación treinta minutos.",
+      "Escribe el siguiente paso pequeño y haz solo eso.",
+      "Di una vez, con voz normal: «La fila empieza allí».",
+      "Silencia esa cuenta durante un mes.",
+      "Felicita primero. Después escribe lo que quieres para ti.",
+      "Empieza con «Lo que quería decir es» y usa una sola frase.",
+      "Tacha una cosa de la lista de hoy y cuéntale a alguien que estás sin fuerzas.",
+      "Suelta el aire despacio una vez y sigue tu camino."
+    ],
+    "back": "Pregunta anterior",
+    "send": "Enviar el test a amigos",
+    "save": "Guardar como imagen",
+    "hold": "Mantén pulsada la imagen para guardarla.",
+    "close": "Cerrar",
+    "next": "Prueba uno de estos",
+    "theme": "Cambiar entre claro y oscuro",
+    "lang": "Cambiar idioma",
+    "noCopy": "No se copió el enlace. Copia la dirección del navegador.",
+    "tests": {
+      "soul": {
+        "name": "Test de Edad del Alma",
+        "line": "¿Qué edad tiene tu alma?"
+      },
+      "attachment": {
+        "name": "Estilo de Apego"
+      },
+      "animal": {
+        "name": "Test de Personalidad Animal"
+      },
+      "zodiac": {
+        "name": "Compatibilidad Zodiacal"
+      }
+    }
   }
 }

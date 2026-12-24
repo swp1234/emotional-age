@@ -1,66 +1,20 @@
 {
   "meta": {
-    "title": "Emotionales Alter Test | DopaBrain",
-    "description": "Entdecke dein emotionales Alter! 12 Fragen zur Messung deiner emotionalen Reife, Empathie und Selbstwahrnehmung."
+    "title": "Emotionales Alter: Test | DopaBrain",
+    "description": "Zehn Momente aus dem Alltag, je ein Tipp. Sieh, wie alt sich deine Gefühle heute verhalten."
   },
   "a11y": {
     "skip": "Zum Inhalt springen"
   },
   "app": {
-    "title": "Emotionales Alter Test",
-    "subtitle": "Wie alt ist dein Herz?",
-    "description": "Beantworte 12 Fragen zu emotionaler Regulation, Empathie und Selbstwahrnehmung, um dein wahres emotionales Alter zu entdecken.",
-    "start": "Mein emotionales Alter entdecken"
-  },
-  "quiz": {
-    "progress": "{current} / {total}",
-    "next": "Weiter",
-    "finish": "Mein Ergebnis ansehen"
-  },
-  "tiers": {
-    "child": {
-      "name": "Emotionales Kind",
-      "emoji": "😢",
-      "desc": "Deine Emotionen sitzen am Steuer! Wie ein Kind reagierst du, bevor du denkst. Gefühle treffen hart und schnell, und du hast noch nicht gelernt, die emotionalen Wellen zu reiten. Die gute Nachricht? Bewusstsein ist der erste Schritt zum Wachstum!"
-    },
-    "teen": {
-      "name": "Emotionaler Teenager",
-      "emoji": "😖",
-      "desc": "Du lernst, deine Gefühle zu managen, aber es ist noch in Arbeit. Manchmal klappt es gut, manchmal gewinnen die Emotionen. Du bist auf dem richtigen Weg — mach weiter!"
-    },
-    "young": {
-      "name": "Emotionaler junger Erwachsener",
-      "emoji": "😊",
-      "desc": "Du entwickelst echte emotionale Intelligenz! Meist kannst du deine Gefühle managen, Empathie zeigen und Konflikte mit einer gewissen Reife bewältigen. Du baust Werkzeuge für tiefere Verbindungen!"
-    },
-    "mature": {
-      "name": "Emotional Reif",
-      "emoji": "🧘",
-      "desc": "Du hast ein schönes Gleichgewicht erreicht. Du verstehst deine Emotionen, setzt gesunde Grenzen und gehst mit Empathie und Weisheit durchs Leben. Menschen fühlen sich sicher in deiner Nähe."
-    },
-    "elder": {
-      "name": "Emotionaler Weiser",
-      "emoji": "🧓",
-      "desc": "Du besitzt tiefe emotionale Weisheit, die aus echter innerer Arbeit kommt. Du navigierst die Stürme des Lebens mit Anmut, schaffst Raum für andere ohne dich selbst zu verlieren und verwandelst Schmerz in Wachstum. Du bist ein seltenes Licht."
-    }
+    "title": "Emotionales Alter: Test",
+    "lead": "Zehn Momente aus dem Alltag. Tippe auf das Gesicht, das zu dir passt.",
+    "start": "Los geht’s"
   },
   "result": {
     "title": "Dein emotionales Alter",
     "yearsOld": "Jahre alt",
-    "retake": "Erneut testen",
-    "moreTests": "Mehr entdecken",
-    "spectrumLeft": "Reaktiv",
-    "spectrumRight": "Weise"
-  },
-  "related": {
-    "mentalAge": "Mentales Alter",
-    "eqTest": "EQ-Test",
-    "emotionIceberg": "Emotions-Eisberg",
-    "hspTest": "HSP-Test",
-    "soulAge": "Seelenalter-Test",
-    "stressCheck": "Stress-Check",
-    "attachmentStyle": "Bindungsstil-Test",
-    "futureSelf": "Zukünftiges Ich"
+    "retake": "Erneut testen"
   },
   "radar": {
     "regulation": "Regulation",
@@ -71,44 +25,26 @@
     "boundaries": "Grenzen"
   },
   "share": {
-    "title": "Teile dein Ergebnis",
-    "text": "Mein emotionales Alter ist {age} Jahre! Ich bin \"{tier}\" 😢 Finde deins heraus:",
-    "twitter": "Auf X teilen",
-    "copyUrl": "Link kopieren",
-    "copied": "Kopiert!",
-    "downloadCard": "Karte speichern"
+    "copied": "Kopiert!"
   },
   "nav": {
     "back": "DopaBrain Startseite"
   },
-  "engage": {
-    "result1": "Emotionales Alter 15 — Impulsiv",
-    "result2": "Emotionales Alter 30 — Im Wachsen",
-    "result3": "Emotionales Alter 55 — Ruhig und ausgeglichen",
-    "result4": "Emotionales Alter 75+ — Sehr gelassen"
-  },
   "about": {
     "toggle": "Über den Test zum emotionalen Alter",
-    "heading1": "So funktioniert der Test",
-    "text1": "Du siehst 10 Alltagssituationen. Mit einem Regler wählst du jeweils einen Punkt zwischen zwei gegensätzlichen Reaktionen; die 10 Punkte werden zum Spaß in ein „emotionales Alter“ umgerechnet.",
-    "heading2": "Was das Ergebnis bedeutet",
+    "text1": "Du siehst 10 Alltagssituationen und wählst je eins von fünf Gesichtern, von aufgebracht bis ruhig. Die 10 Gesichter werden zum Spaß in ein „emotionales Alter“ umgerechnet.",
     "text2": "Die Zahl fasst nur deine 10 heutigen Antworten zusammen. Sie misst keine Reife und ist keine psychologische Beurteilung; nutze sie, um über deine Reaktionen nachzudenken.",
-    "boundary": "Dieser Test dient der Selbstreflexion und Achtsamkeit und ersetzt keine fachärztliche oder klinisch-psychologische Diagnostik.",
-    "faqTitle": "Häufig gestellte Fragen (FAQ)",
-    "faq4Q": "Q: Werden Antworten oder Testergebnisse gespeichert?",
-    "faq4A": "A: Niemals. Sämtliche Auswertungen finden vollständig lokal in Ihrem Browser statt.",
-    "reviewDate": "Redaktionelle Prüfung: November 2026",
-    "reviewTeam": "DopaBrain Redaktion"
+    "faq4Q": "Werden meine Antworten gespeichert?",
+    "faq4A": "Nein. Deine Antworten bleiben auf dieser Seite und werden nirgendwohin gesendet."
   },
   "curated": {
-    "badge": "LEKTÜRE FÜR EMOTIONALE REIFE",
     "title": "Emotionsregulation gezielt vertiefen",
     "book1Title": "Emotionale Intelligenz",
     "book1Desc": "Daniel Goleman • Grundlagenwerk über Selbstwahrnehmung und Impulskontrolle.",
     "book2Title": "Atlas des Herzens (Atlas of the Heart)",
     "book2Desc": "Brené Brown • Präzise Sprache für komplexe Gefühle und Grenzen.",
-    "readPill": "Buch ansehen ↗",
-    "disclosure": "Kuratierte Lektüre zur Emotionskompetenz. Regionale Links (dopabrain-20)."
+    "cta": "Buch ansehen",
+    "disclosure": "Affiliate-Hinweis: Als Amazon-Partner verdient DopaBrain an qualifizierten Verkäufen."
   },
   "scenarios": {
     "s1": {
@@ -162,10 +98,62 @@
       "right": "Empathie zeigen – vielleicht hat die Person einen schlechten Tag"
     }
   },
-  "nextStep": {
-    "label": "Empfohlener nächster Schritt",
-    "title": "HSP-Sensibilitätstest",
-    "desc": "Entdecke in 3 Minuten, wie sensorische und emotionale Tiefe deinen Alltag prägen.",
-    "cta": "HSP-Test starten →"
+  "v2": {
+    "calm": "Dein ruhigster Moment",
+    "hot": "Hier kochst du hoch",
+    "tip": "Probier das beim nächsten Mal",
+    "middle": "Du bist zehnmal in der Mitte geblieben. Wenig bringt dich auf, und wenig lässt dich ganz ruhig.",
+    "count": "Ruhige Seite: {n} von 10",
+    "share": "Emotionales Alter: Test: Zehn Momente aus dem Alltag, je ein Tipp. Sieh, wie alt sich deine Gefühle heute verhalten.",
+    "names": [
+      "Donnerkind",
+      "Teenie am Schlagzeug",
+      "Junger Entdeckergeist",
+      "Ruhe am Steuer",
+      "Seele im Teehaus"
+    ],
+    "descs": [
+      "Deine Gefühle kommen zuerst und klopfen laut. Andere wissen immer, woran sie bei dir sind.",
+      "Du fühlst erst viel und denkst später nach. Eine stille Minute hilft dir mehr als allen anderen.",
+      "Du kennst die ruhige Antwort und nutzt sie etwa jedes zweite Mal. Der Rest ergibt gute Geschichten.",
+      "Du merkst die Hitze, bevor du sprichst. Wenn etwas schiefgeht, rufen Freunde dich an.",
+      "Dich erschüttert wenig. Sag es trotzdem, wenn etwas wehtut."
+    ],
+    "tips": [
+      "Sag „Ich hatte mich darauf gefreut“ und such einen neuen Termin.",
+      "Stell eine Rückfrage: „Welchen Teil würdest du ändern?“",
+      "Leg das Handy dreißig Minuten in ein anderes Zimmer.",
+      "Schreib den nächsten kleinen Schritt auf und mach nur den.",
+      "Sag einmal in normalem Ton: „Die Schlange fängt dort an.“",
+      "Schalte das Konto einen Monat stumm.",
+      "Gratuliere zuerst. Schreib dann auf, was du dir selbst wünschst.",
+      "Beginne mit „Ich meinte“ und bleib bei einem Satz.",
+      "Streich eine Sache von der heutigen Liste und sag jemandem, dass du müde bist.",
+      "Atme einmal langsam aus und geh weiter."
+    ],
+    "back": "Vorherige Frage",
+    "send": "Test an Freunde schicken",
+    "save": "Als Bild speichern",
+    "hold": "Zum Speichern das Bild gedrückt halten.",
+    "close": "Schließen",
+    "next": "Probier als Nächstes",
+    "theme": "Hell oder dunkel",
+    "lang": "Sprache ändern",
+    "noCopy": "Der Link wurde nicht kopiert. Kopiere die Adresse aus dem Browser.",
+    "tests": {
+      "soul": {
+        "name": "Seelenalter-Test",
+        "line": "Wie alt ist deine Seele?"
+      },
+      "attachment": {
+        "name": "Bindungsstil"
+      },
+      "animal": {
+        "name": "Tier-Persönlichkeitstest"
+      },
+      "zodiac": {
+        "name": "Sternzeichen-Kompatibilität"
+      }
+    }
   }
 }

@@ -1,66 +1,20 @@
 {
   "meta": {
-    "title": "Tes Usia Emosional | DopaBrain",
-    "description": "Temukan usia emosionalmu! 12 pertanyaan untuk mengukur kematangan emosional, empati, dan kesadaran diri."
+    "title": "Tes Usia Emosi | DopaBrain",
+    "description": "Sepuluh momen sehari-hari, satu ketukan untuk tiap momen. Lihat berapa usia emosimu hari ini."
   },
   "a11y": {
     "skip": "Langsung ke konten"
   },
   "app": {
-    "title": "Tes Usia Emosional",
-    "subtitle": "Berapa usia hatimu?",
-    "description": "Jawab 12 pertanyaan tentang regulasi emosi, empati, dan kesadaran diri untuk menemukan usia emosionalmu yang sebenarnya.",
-    "start": "Temukan Usia Emosionalku"
-  },
-  "quiz": {
-    "progress": "{current} / {total}",
-    "next": "Lanjut",
-    "finish": "Lihat Hasilku"
-  },
-  "tiers": {
-    "child": {
-      "name": "Anak Emosional",
-      "emoji": "😢",
-      "desc": "Emosimu yang mengemudi! Seperti anak-anak, kamu bereaksi sebelum berpikir. Perasaan datang keras dan cepat, dan kamu belum belajar mengarungi gelombang emosional. Kabar baiknya? Kesadaran adalah langkah pertama menuju pertumbuhan!"
-    },
-    "teen": {
-      "name": "Remaja Emosional",
-      "emoji": "😖",
-      "desc": "Kamu sedang belajar mengelola perasaan, tapi masih dalam proses. Kadang menanganinya dengan baik, kadang emosi menguasai. Kamu di jalur yang benar — terus maju!"
-    },
-    "young": {
-      "name": "Dewasa Muda Emosional",
-      "emoji": "😊",
-      "desc": "Kamu mengembangkan kecerdasan emosional yang nyata! Biasanya bisa mengelola perasaan, menunjukkan empati, dan menangani konflik dengan kematangan tertentu. Kamu membangun alat untuk koneksi yang lebih dalam!"
-    },
-    "mature": {
-      "name": "Matang Secara Emosional",
-      "emoji": "🧘",
-      "desc": "Kamu telah mencapai keseimbangan yang indah. Memahami emosimu, menetapkan batasan yang sehat, dan menghadapi hidup dengan empati dan kebijaksanaan. Orang-orang merasa aman di dekatmu."
-    },
-    "elder": {
-      "name": "Bijaksana Emosional",
-      "emoji": "🧓",
-      "desc": "Kamu memiliki kebijaksanaan emosional mendalam yang datang dari kerja batin yang nyata. Mengarungi badai kehidupan dengan anggun, menciptakan ruang untuk orang lain tanpa kehilangan diri sendiri, dan mengubah rasa sakit menjadi pertumbuhan. Kamu adalah cahaya yang langka."
-    }
+    "title": "Tes Usia Emosi",
+    "lead": "Sepuluh momen sehari-hari. Ketuk wajah yang paling mirip kamu.",
+    "start": "Mulai"
   },
   "result": {
     "title": "Usia Emosionalmu",
     "yearsOld": "tahun",
-    "retake": "Ulangi Tes",
-    "moreTests": "Jelajahi lagi",
-    "spectrumLeft": "Reaktif",
-    "spectrumRight": "Bijaksana"
-  },
-  "related": {
-    "mentalAge": "Usia Mental",
-    "eqTest": "Tes EQ",
-    "emotionIceberg": "Gunung Es Emosi",
-    "hspTest": "Tes HSP",
-    "soulAge": "Usia Jiwa",
-    "stressCheck": "Cek Stres",
-    "attachmentStyle": "Gaya Kelekatan",
-    "futureSelf": "Diri Masa Depan"
+    "retake": "Ulangi Tes"
   },
   "radar": {
     "regulation": "Regulasi",
@@ -71,44 +25,26 @@
     "boundaries": "Batasan"
   },
   "share": {
-    "title": "Bagikan Hasilmu",
-    "text": "Usia emosionalku {age} tahun! Aku \"{tier}\" 😢 Cek punyamu:",
-    "twitter": "Bagikan di X",
-    "copyUrl": "Salin Link",
-    "copied": "Disalin!",
-    "downloadCard": "Simpan Kartu"
+    "copied": "Disalin!"
   },
   "nav": {
     "back": "DopaBrain Beranda"
   },
-  "engage": {
-    "result1": "Usia emosi 15 — Impulsif",
-    "result2": "Usia emosi 30 — Sedang bertumbuh",
-    "result3": "Usia emosi 55 — Tenang dan seimbang",
-    "result4": "Usia emosi 75+ — Sangat tenang"
-  },
   "about": {
     "toggle": "Tentang Tes Usia Emosi",
-    "heading1": "Cara kerja tes",
-    "text1": "Ada 10 situasi sehari-hari. Di setiap situasi kamu memilih titik di antara dua reaksi yang berlawanan; 10 titik itu diubah menjadi “usia emosi” untuk hiburan.",
-    "heading2": "Arti hasilnya",
+    "text1": "Kamu melihat 10 situasi sehari-hari dan memilih satu dari lima wajah, dari yang panas sampai yang tenang. Sepuluh wajah itu diubah menjadi “usia emosi” untuk hiburan.",
     "text2": "Angka ini hanya merangkum 10 pilihanmu hari ini. Ini tidak mengukur kedewasaan dan bukan penilaian psikologis; pakai untuk memikirkan caramu bereaksi.",
-    "boundary": "Tes ini adalah sarana edukasi untuk refleksi diri dan bukan merupakan diagnosis psikologis atau psikiatris klinis.",
-    "faqTitle": "Pertanyaan Umum (FAQ)",
-    "faq4Q": "Q: Apakah jawaban atau data saya disimpan?",
-    "faq4A": "A: Tidak pernah. Semua penghitungan berlangsung lokal di peramban Anda tanpa pengiriman data keluar.",
-    "reviewDate": "Tinjauan Redaksi: November 2026",
-    "reviewTeam": "Redaksi DopaBrain"
+    "faq4Q": "Apakah jawabanku disimpan?",
+    "faq4A": "Tidak. Jawabanmu tetap di halaman ini dan tidak dikirim ke mana pun."
   },
   "curated": {
-    "badge": "BACAAN KEMATANGAN EMOSIONAL",
     "title": "Bangun Regulasi Emosi Lebih Dalam",
     "book1Title": "Emotional Intelligence",
     "book1Desc": "Daniel Goleman • Sains dasar tentang kesadaran diri dan kontrol impuls.",
     "book2Title": "Atlas of the Heart",
     "book2Desc": "Brené Brown • Bahasa praktis untuk memahami emosi yang kompleks.",
-    "readPill": "Lihat Buku ↗",
-    "disclosure": "Bacaan pilihan literasi emosi. Tautan menyesuaikan wilayah (dopabrain-20)."
+    "cta": "Lihat Buku",
+    "disclosure": "Pengungkapan afiliasi: Sebagai Amazon Associate, DopaBrain dapat memperoleh komisi dari pembelian yang memenuhi syarat."
   },
   "scenarios": {
     "s1": {
@@ -162,10 +98,62 @@
       "right": "Berempati — mungkin harinya sedang buruk"
     }
   },
-  "nextStep": {
-    "label": "Langkah Berikutnya",
-    "title": "Tes Sensitivitas HSP",
-    "desc": "Kenali bagaimana kepekaan sensorik dan emosimu memengaruhi keseharian dalam 3 menit.",
-    "cta": "Mulai Tes HSP →"
+  "v2": {
+    "calm": "Momen paling tenangmu",
+    "hot": "Saat kamu mudah panas",
+    "tip": "Coba ini lain kali",
+    "middle": "Kamu memilih tengah sepuluh kali. Tidak banyak yang memancingmu, dan tidak banyak yang membuatmu benar-benar tenang.",
+    "count": "Sisi tenang: {n} dari 10",
+    "share": "Tes Usia Emosi: Sepuluh momen sehari-hari, satu ketukan untuk tiap momen. Lihat berapa usia emosimu hari ini.",
+    "names": [
+      "Bocah Guntur",
+      "Remaja Drumer",
+      "Penjelajah Muda",
+      "Kapten Tenang",
+      "Pemilik Kedai Teh"
+    ],
+    "descs": [
+      "Emosimu datang lebih dulu dan mengetuk keras. Orang selalu tahu apa yang kamu rasakan.",
+      "Kamu merasakan dulu, berpikir kemudian. Satu menit hening paling menolongmu.",
+      "Kamu tahu jawaban yang tenang dan memakainya kira-kira separuh waktu. Sisanya jadi cerita seru.",
+      "Kamu sadar mulai panas sebelum bicara. Teman menghubungimu saat ada masalah.",
+      "Tidak banyak yang mengguncangmu. Tetap katakan kalau ada yang menyakitkan."
+    ],
+    "tips": [
+      "Bilang “Padahal aku menantikannya”, lalu pilih tanggal baru.",
+      "Balas dengan satu pertanyaan: “Bagian mana yang perlu diubah?”",
+      "Taruh ponsel di ruangan lain selama tiga puluh menit.",
+      "Tulis langkah kecil berikutnya dan kerjakan itu saja.",
+      "Katakan sekali dengan suara biasa, “Antrenya mulai dari sana.”",
+      "Bisukan akun itu selama sebulan.",
+      "Beri selamat dulu. Lalu tulis apa yang kamu inginkan untuk dirimu.",
+      "Mulai dengan “Maksudku begini” dan cukup satu kalimat.",
+      "Coret satu hal dari daftar hari ini dan bilang ke seseorang bahwa kamu lelah.",
+      "Embuskan napas pelan sekali, lalu jalan terus."
+    ],
+    "back": "Pertanyaan sebelumnya",
+    "send": "Kirim tes ke teman",
+    "save": "Simpan sebagai gambar",
+    "hold": "Tekan lama gambar untuk menyimpannya.",
+    "close": "Tutup",
+    "next": "Coba salah satu ini",
+    "theme": "Ganti terang atau gelap",
+    "lang": "Ganti bahasa",
+    "noCopy": "Tautan tidak tersalin. Salin alamat dari peramban.",
+    "tests": {
+      "soul": {
+        "name": "Tes Usia Jiwa",
+        "line": "Berapa usia jiwamu?"
+      },
+      "attachment": {
+        "name": "Gaya Kelekatan"
+      },
+      "animal": {
+        "name": "Tes Kepribadian Hewan"
+      },
+      "zodiac": {
+        "name": "Kecocokan Zodiak"
+      }
+    }
   }
 }

@@ -1,20 +1,15 @@
 {
   "meta": {
-    "title": "What Is Your Emotional Age? Free Emotional Maturity Test | DopaBrain",
-    "description": "Drag sliders across 10 real-life emotional scenarios to discover your true emotional age! Are you emotionally 15 or 75? Free test with instant results."
+    "title": "Emotional Age Test | DopaBrain",
+    "description": "Ten everyday moments, one tap each. See how old your feelings act today."
   },
   "a11y": {
     "skip": "Skip to content"
   },
   "app": {
-    "title": "What Is Your Emotional Age? - Emotional Maturity Test",
-    "subtitle": "How old is your heart?",
-    "description": "Drag the slider between two reactions across 10 emotional scenarios to discover your true emotional age.",
-    "start": "Discover My Emotional Age - Free"
-  },
-  "quiz": {
-    "next": "Next",
-    "finish": "See My Result"
+    "title": "Emotional Age Test",
+    "lead": "Ten everyday moments. Tap the face that fits you.",
+    "start": "Start"
   },
   "scenarios": {
     "s1": {
@@ -68,95 +63,89 @@
       "right": "Feel empathy — they might be having a bad day"
     }
   },
-  "tiers": {
-    "child": {
-      "name": "Emotional Child",
-      "emoji": "😢",
-      "desc": "Your emotions are in the driver's seat! Like a child, you react before you think. Feelings hit hard and fast. The good news? Awareness is the first step to growth."
-    },
-    "teen": {
-      "name": "Emotional Teenager",
-      "emoji": "😖",
-      "desc": "You're learning to manage your feelings, but it's still a work in progress. Sometimes you handle things well, other times emotions get the best of you."
-    },
-    "young": {
-      "name": "Emotional Young Adult",
-      "emoji": "😊",
-      "desc": "You're developing real emotional intelligence! You can usually manage your feelings, show empathy, and handle conflict with growing maturity."
-    },
-    "mature": {
-      "name": "Emotionally Mature",
-      "emoji": "🧘",
-      "desc": "You've reached a beautiful balance. You understand your emotions, set healthy boundaries, and approach life with empathy and wisdom."
-    },
-    "elder": {
-      "name": "Emotional Elder",
-      "emoji": "🧓",
-      "desc": "You possess deep emotional wisdom. You navigate life's storms with grace, hold space for others without losing yourself, and transform pain into growth."
-    }
-  },
   "result": {
     "title": "Your Emotional Age",
     "yearsOld": "years old",
-    "retake": "Retake Test",
-    "spectrumLeft": "Reactive",
-    "spectrumRight": "Wise",
-    "moreTests": "Explore More"
-  },
-  "related": {
-    "mentalAge": "Mental Age",
-    "eqTest": "EQ Test",
-    "emotionIceberg": "Emotion Iceberg",
-    "hspTest": "HSP Test",
-    "soulAge": "Soul Age",
-    "stressCheck": "Stress Check",
-    "attachmentStyle": "Attachment Style",
-    "futureSelf": "Future Self"
+    "retake": "Retake Test"
   },
   "share": {
-    "title": "Share Your Result",
-    "text": "My emotional age is {age}! I'm \"{tier}\" 😢 Check yours:",
-    "twitter": "Share on X",
-    "copyUrl": "Copy Link",
-    "copied": "Copied!",
-    "downloadCard": "Save Story Card"
+    "copied": "Copied!"
   },
   "nav": {
     "back": "DopaBrain Home"
   },
-  "engage": {
-    "result1": "Emotional age 15 — Impulsive",
-    "result2": "Emotional age 30 — Still growing",
-    "result3": "Emotional age 55 — Calm and balanced",
-    "result4": "Emotional age 75+ — Very calm"
-  },
   "about": {
     "toggle": "About the Emotional Age Test",
-    "heading1": "How the test works",
-    "text1": "You see 10 everyday situations. For each one, a slider lets you pick a point between two opposite reactions. The 10 points are turned into an \"emotional age\" for fun.",
-    "heading2": "What the result means",
+    "text1": "You see 10 everyday situations and pick one of five faces, from heated to calm. The 10 faces are turned into an “emotional age” for fun.",
     "text2": "The number only sums up your 10 choices today. It does not measure maturity and is not a psychological assessment. Use it to think about how you react.",
-    "boundary": "This assessment is designed as an educational self-reflection and emotional awareness framework. It does not replace clinical psychiatric evaluations or standardized psychological diagnostics.",
-    "faqTitle": "Frequently Asked Questions",
-    "faq4Q": "Q: Are my test answers or emotional profile saved?",
-    "faq4A": "A: Never. All calculations are executed 100% locally on your device within your browser. No scenario slider positions or scores are logged or sent to external servers.",
-    "reviewDate": "Editorial Review: November 2026",
-    "reviewTeam": "DopaBrain editorial"
+    "faq4Q": "Are my answers saved?",
+    "faq4A": "No. Your answers stay on this page and are not sent anywhere."
   },
   "curated": {
-    "badge": "EMOTIONAL MATURITY READING",
     "title": "Build Deeper Emotional Regulation",
     "book1Title": "Emotional Intelligence",
     "book1Desc": "Daniel Goleman • Foundational science on self-awareness and impulse regulation.",
     "book2Title": "Atlas of the Heart",
     "book2Desc": "Brené Brown • Practical language for navigating complex feelings cleanly.",
-    "readPill": "View Book ↗",
-    "disclosure": "Curated emotional literacy reading. Links adapt by region (dopabrain-20)."
+    "cta": "View Book",
+    "disclosure": "Affiliate disclosure: As an Amazon Associate, DopaBrain may earn from qualifying purchases."
   },
-  "nextStep": {
-    "label": "Recommended Next Step",
-    "title": "HSP Sensitivity Test",
-    "desc": "Explore how sensory and emotional sensitivity shape your daily reactions in 3 minutes.",
-    "cta": "Take HSP Test →"
+  "v2": {
+    "calm": "Your calmest moment",
+    "hot": "Where you heat up",
+    "tip": "Try this next time",
+    "middle": "You stayed in the middle all ten times. Little sets you off, and little leaves you fully calm.",
+    "count": "Calm side: {n} of 10",
+    "share": "Emotional Age Test: Ten everyday moments, one tap each. See how old your feelings act today.",
+    "names": [
+      "Thunder Kid",
+      "Teen Drummer",
+      "Young Explorer",
+      "Steady Captain",
+      "Tea Master"
+    ],
+    "descs": [
+      "Your feelings arrive first and knock loudly. People always know where they stand with you.",
+      "You feel a lot now and think it over later. One quiet minute helps you more than anyone.",
+      "You know the calm answer and use it about half the time. The other half makes good stories.",
+      "You notice the heat before you speak. Friends call you when things go wrong.",
+      "Little shakes you. Just say so when something does hurt."
+    ],
+    "tips": [
+      "Say “I was looking forward to it”, then pick a new date.",
+      "Ask one question back: “Which part would you change?”",
+      "Leave the phone in another room for thirty minutes.",
+      "Write down the next small step and do only that.",
+      "Say “The line starts there” once, in a normal voice.",
+      "Mute the account for a month.",
+      "Congratulate them first. Then write down what you want for yourself.",
+      "Start with “What I meant was” and keep it to one sentence.",
+      "Cross one thing off today’s list and tell someone you are tired.",
+      "Breathe out slowly once, then walk on."
+    ],
+    "back": "Previous question",
+    "send": "Send the test to friends",
+    "save": "Save as a picture",
+    "hold": "Press and hold the picture to save it.",
+    "close": "Close",
+    "next": "Try one of these next",
+    "theme": "Switch light or dark",
+    "lang": "Change language",
+    "noCopy": "The link was not copied. Copy the address from your browser.",
+    "tests": {
+      "soul": {
+        "name": "Soul Age Test",
+        "line": "How old is your soul?"
+      },
+      "attachment": {
+        "name": "Attachment Style"
+      },
+      "animal": {
+        "name": "Animal Personality Test"
+      },
+      "zodiac": {
+        "name": "Zodiac Compatibility"
+      }
+    }
   }
 }

@@ -1,66 +1,20 @@
 {
   "meta": {
     "title": "Duygusal Yaş Testi | DopaBrain",
-    "description": "Duygusal yaşını keşfet! 12 soruyla duygusal olgunluğunu, empati yeteneğini ve öz farkındalığını ölç."
+    "description": "On günlük an, her birinde tek dokunuş. Duygularınız bugün kaç yaşında gibi davranıyor, görün."
   },
   "a11y": {
     "skip": "İçeriğe atla"
   },
   "app": {
     "title": "Duygusal Yaş Testi",
-    "subtitle": "Kalbinin yaşı kaç?",
-    "description": "Duygu düzenlemesi, empati ve öz farkındalık hakkında 12 soruyu cevaplayarak gerçek duygusal yaşını keşfet.",
-    "start": "Duygusal Yaşımı Keşfet"
-  },
-  "quiz": {
-    "progress": "{current} / {total}",
-    "next": "İleri",
-    "finish": "Sonucumu Gör"
-  },
-  "tiers": {
-    "child": {
-      "name": "Duygusal Çocuk",
-      "emoji": "😢",
-      "desc": "Duyguların direksiyonda! Bir çocuk gibi, düşünmeden tepki veriyorsun. Duygular sert ve hızlı vuruyor ve henüz duygusal dalgaları sürmeyi öğrenmemişsin. İyi haber? Farkındalık büyümenin ilk adımı!"
-    },
-    "teen": {
-      "name": "Duygusal Ergen",
-      "emoji": "😖",
-      "desc": "Duygularını yönetmeyi öğreniyorsun ama hâlâ gelişim aşamasında. Bazen iyi idare ediyorsun, bazen duygular ağır basıyor. Doğru yoldasın — devam et!"
-    },
-    "young": {
-      "name": "Duygusal Genç Yetişkin",
-      "emoji": "😊",
-      "desc": "Gerçek duygusal zeka geliştiriyorsun! Genellikle duygularını yönetebilir, empati gösterebilir ve çatışmaları belli bir olgunlukla ele alabilirsin. Daha derin bağlantılar için araçlar inşa ediyorsun!"
-    },
-    "mature": {
-      "name": "Duygusal Olarak Olgun",
-      "emoji": "🧘",
-      "desc": "Güzel bir denge buldun. Duygularını anlıyorsun, sağlıklı sınırlar koyuyorsun ve yaşama empati ve bilgelikle yaklaşıyorsun. İnsanlar duygusal istikrarın sayesinde yanında kendini güvende hissediyor."
-    },
-    "elder": {
-      "name": "Duygusal Bilge",
-      "emoji": "🧓",
-      "desc": "Gerçek iç çalışmadan gelen derin duygusal bilgeliğe sahipsin. Hayatın fırtınalarında zarafetle yol alıyorsun, kendini kaybetmeden başkalarına alan yaratıyorsun ve acıyı büyümeye dönüştürüyorsun. Nadir bir ışıksın."
-    }
+    "lead": "On günlük an. Size uyan yüze dokunun.",
+    "start": "Başla"
   },
   "result": {
     "title": "Duygusal Yaşın",
     "yearsOld": "yaş",
-    "retake": "Tekrar Yap",
-    "moreTests": "Daha fazla keşfet",
-    "spectrumLeft": "Tepkisel",
-    "spectrumRight": "Bilge"
-  },
-  "related": {
-    "mentalAge": "Zihinsel Yaş",
-    "eqTest": "EQ Testi",
-    "emotionIceberg": "Duygu Buzdağı",
-    "hspTest": "HSP Testi",
-    "soulAge": "Ruh Yaşı Testi",
-    "stressCheck": "Stres Kontrolü",
-    "attachmentStyle": "Bağlanma Stili",
-    "futureSelf": "Gelecekteki Ben"
+    "retake": "Tekrar Yap"
   },
   "radar": {
     "regulation": "Düzenleme",
@@ -71,101 +25,135 @@
     "boundaries": "Sınırlar"
   },
   "share": {
-    "title": "Sonucunu Paylaş",
-    "text": "Duygusal yaşım {age}! Ben \"{tier}\" 😢 Seninkini öğren:",
-    "twitter": "X'te Paylaş",
-    "copyUrl": "Linki Kopyala",
-    "copied": "Kopyalandı!",
-    "downloadCard": "Kartı Kaydet"
+    "copied": "Kopyalandı!"
   },
   "nav": {
     "back": "DopaBrain Ana Sayfa"
   },
-  "engage": {
-    "result1": "Duygusal yaş 15 — Dürtüsel",
-    "result2": "Duygusal yaş 30 — Gelişiyor",
-    "result3": "Duygusal yaş 55 — Sakin ve dengeli",
-    "result4": "Duygusal yaş 75+ — Çok sakin"
-  },
   "about": {
     "toggle": "Duygusal Yaş Testi hakkında",
-    "heading1": "Test nasıl çalışır?",
-    "text1": "10 günlük durum gösterilir. Her birinde kaydırıcıyla iki zıt tepki arasında bir nokta seçersiniz; bu 10 nokta eğlence amaçlı bir “duygusal yaşa” çevrilir.",
-    "heading2": "Sonuç ne anlama gelir?",
+    "text1": "10 günlük durum görür, öfkeliden sakine beş yüzden birini seçersiniz. Seçtiğiniz 10 yüz, eğlence için bir “duygusal yaşa” çevrilir.",
     "text2": "Sayı yalnızca bugünkü 10 seçiminizi özetler. Olgunluğu ölçmez, psikolojik değerlendirme değildir; tepkilerinizi düşünmek için kullanın.",
-    "boundary": "Bu değerlendirme öz farkındalık ve duygusal denge amaçlı bir eğitim aracıdır, tıbbi tanı yerine geçmez.",
-    "faqTitle": "Sıkça Sorulan Sorular (SSS)",
-    "faq4Q": "Q: Yanıtlarım veya sonuçlarım sunucuya iletiliyor mu?",
-    "faq4A": "A: Kesinlikle hayır. Tüm hesaplamalar tarayıcınızda yerel olarak gerçekleşir.",
-    "reviewDate": "Editöryal İnceleme: Kasım 2026",
-    "reviewTeam": "DopaBrain editörlüğü"
+    "faq4Q": "Cevaplarım kaydediliyor mu?",
+    "faq4A": "Hayır. Cevaplarınız bu sayfada kalır ve hiçbir yere gönderilmez."
   },
   "curated": {
-    "badge": "DUYGUSAL OLGUNLUK OKUMALARI",
     "title": "Duygusal Düzenleme Becerini Güçlendir",
     "book1Title": "Duygusal Zeka (Emotional Intelligence)",
     "book1Desc": "Daniel Goleman • Öz-farkındalık ve dürtü kontrolü üzerine temel çalışma.",
     "book2Title": "Kalbin Atlası (Atlas of the Heart)",
     "book2Desc": "Brené Brown • Karmaşık duyguları net biçimde anlama rehberi.",
-    "readPill": "Kitabı Gör ↗",
-    "disclosure": "Seçilmiş duygusal okuryazarlık kitapları. Bölgesel bağlantılar (dopabrain-20)."
+    "cta": "Kitabı İncele",
+    "disclosure": "Ortaklık bildirimi: Amazon İş Ortağı olarak uygun satın alımlardan gelir elde edebiliriz."
   },
   "scenarios": {
     "s1": {
-      "text": "Arkadaşın planları son dakikada iptal ediyor.",
+      "text": "Arkadaşınız planları son dakikada iptal ediyor.",
       "left": "Öfkeyle patlamak",
-      "right": "Anlayışla karşılayıp sakinçe yeniden planlamak"
+      "right": "Anlayışla karşılayıp sakince yeniden planlamak"
     },
     "s2": {
-      "text": "Biri işini başkalarının önünde eleştiriyor.",
+      "text": "Biri işinizi başkalarının önünde eleştiriyor.",
       "left": "Savunmaya geçip tartışmak",
       "right": "Geri bildirime açık kalmak"
     },
     "s3": {
-      "text": "Partnerin saatlerdir mesajına cevap vermedi.",
+      "text": "Partneriniz saatlerdir mesajınıza cevap vermedi.",
       "left": "Kaygıya kapılıp aşırı düşünmek",
       "right": "Güvenmek ve sakin kalmak"
     },
     "s4": {
-      "text": "İşte büyük bir hata yaptın.",
+      "text": "İşte büyük bir hata yaptınız.",
       "left": "Kendinden nefret edip utanca boğulmak",
       "right": "Kendine şefkat gösterip hatayı düzeltmek"
     },
     "s5": {
-      "text": "Biri sırada tam önüne geçiyor.",
+      "text": "Biri sırada tam önünüze geçiyor.",
       "left": "Sert ve agresif şekilde çıkışmak",
-      "right": "Akışına bırakmak, enerjine değmez"
+      "right": "Akışına bırakmak, enerjinize değmez"
     },
     "s6": {
-      "text": "Eski sevgilin yeni biriyle fotoğraf paylaşıyor.",
+      "text": "Eski sevgiliniz yeni biriyle fotoğraf paylaşıyor.",
       "left": "Takıntı yapıp profilini incelemek",
       "right": "Onun adına içtenlikle mutlu olmak"
     },
     "s7": {
-      "text": "Arkadaşın her zaman hayalini kurduğun şeyi başarıyor.",
+      "text": "Arkadaşınız her zaman hayalini kurduğunuz şeyi başarıyor.",
       "left": "Kıskançlığa kapılmak",
-      "right": "Başarısını tüm kalbinle kutlamak"
+      "right": "Başarısını tüm kalbinizle kutlamak"
     },
     "s8": {
-      "text": "Biri niyetini tamamen yanlış anlıyor.",
+      "text": "Biri niyetinizi tamamen yanlış anlıyor.",
       "left": "Sinirlenip açıklamaktan vazgeçmek",
       "right": "Sabırla ve empatiyle açıklığa kavuşturmak"
     },
     "s9": {
-      "text": "Hayattaki her şeyin seni tamamen bunalttığını hissediyorsun.",
+      "text": "Hayattaki her şeyin sizi tamamen bunalttığını hissediyorsunuz.",
       "left": "Kapanıp kendini herkesten soyutlamak",
       "right": "Destek istemek ve kendine dinlenme izni vermek"
     },
     "s10": {
-      "text": "Bir yabancı hiçbir sebep yokken sana kaba davranıyor.",
+      "text": "Bir yabancı hiçbir sebep yokken size kaba davranıyor.",
       "left": "Aynı kabalıkla karşılık vermek",
       "right": "Empati kurmak — belki kötü bir gün geçiriyordur"
     }
   },
-  "nextStep": {
-    "label": "Önerilen Sonraki Adım",
-    "title": "HSP Hassasiyet Testi",
-    "desc": "Duyusal ve duygusal hassasiyetinin günlük tepkilerini nasıl şekillendirdiğini keşfet.",
-    "cta": "HSP Testini Başlat →"
+  "v2": {
+    "calm": "En sakin anınız",
+    "hot": "Parladığınız an",
+    "tip": "Bir dahaki sefere bunu deneyin",
+    "middle": "On seferde de ortada kaldınız. Sizi pek az şey kızdırıyor, pek az şey de tamamen sakin bırakıyor.",
+    "count": "Sakin taraf: 10 seferde {n}",
+    "share": "Duygusal Yaş Testi: On günlük an, her birinde tek dokunuş. Duygularınız bugün kaç yaşında gibi davranıyor, görün.",
+    "names": [
+      "Gök Gürültüsü Çocuk",
+      "Ergen Davulcu",
+      "Genç Kâşif",
+      "Sakin Kaptan",
+      "Çay Ustası"
+    ],
+    "descs": [
+      "Duygularınız önce gelir ve kapıyı yüksek sesle çalar. İnsanlar ne hissettiğinizi hep bilir.",
+      "Önce çok hisseder, sonra düşünürsünüz. Sessiz bir dakika en çok size iyi gelir.",
+      "Sakin cevabı bilir, yaklaşık yarısında kullanırsınız. Diğer yarısından güzel hikâyeler çıkar.",
+      "Konuşmadan önce öfkenin yükseldiğini fark edersiniz. İşler ters gidince arkadaşlarınız sizi arar.",
+      "Sizi pek az şey sarsar. Yine de canınız yandığında söyleyin."
+    ],
+    "tips": [
+      "“Bunu dört gözle bekliyordum” deyin, sonra yeni bir gün seçin.",
+      "Tek bir soru sorun: “Hangi kısmını değiştirirdiniz?”",
+      "Telefonu otuz dakika başka bir odada bırakın.",
+      "Sıradaki küçük adımı yazın ve yalnızca onu yapın.",
+      "Normal bir sesle bir kez “Sıra oradan başlıyor” deyin.",
+      "O hesabı bir ay sessize alın.",
+      "Önce tebrik edin. Sonra kendiniz için ne istediğinizi yazın.",
+      "“Demek istediğim şuydu” diye başlayın ve tek cümlede kalın.",
+      "Bugünün listesinden bir işi silin ve birine yorulduğunuzu söyleyin.",
+      "Bir kez yavaşça nefes verin ve yolunuza devam edin."
+    ],
+    "back": "Önceki soru",
+    "send": "Testi arkadaşlarınıza gönderin",
+    "save": "Resim olarak kaydet",
+    "hold": "Kaydetmek için resme basılı tutun.",
+    "close": "Kapat",
+    "next": "Sırada bunlardan biri olsun",
+    "theme": "Açık veya koyu yap",
+    "lang": "Dili değiştir",
+    "noCopy": "Bağlantı kopyalanamadı. Adresi tarayıcıdan kopyalayın.",
+    "tests": {
+      "soul": {
+        "name": "Ruh Yaşı Testi",
+        "line": "Ruhun kaç yaşında?"
+      },
+      "attachment": {
+        "name": "Bağlanma Stili"
+      },
+      "animal": {
+        "name": "Hayvan Kişilik Testi"
+      },
+      "zodiac": {
+        "name": "Burç Uyumu"
+      }
+    }
   }
 }

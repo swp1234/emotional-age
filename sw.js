@@ -1,9 +1,10 @@
-const CACHE_NAME = 'emotional-age-v11-persona-theme';
+const CACHE_NAME = 'emotional-age-v12-faces';
 const urlsToCache = [
   './',
   './index.html',
   './css/style.css',
   './js/app.js',
+  './js/art.js',
   './js/i18n.js',
   './manifest.json',
   './icon-192.svg',

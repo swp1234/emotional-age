@@ -10,7 +10,8 @@ class I18n {
             const urlLang = params.get('lang');
             if (urlLang && this.supportedLanguages.includes(urlLang)) return urlLang;
         } catch (e) {}
-        const saved = localStorage.getItem('app_language');
+        let saved = null;
+        try { saved = localStorage.getItem('app_language'); } catch (e) {}
         if (saved && this.supportedLanguages.includes(saved)) return saved;
         const browser = (navigator.language || navigator.userLanguage).split('-')[0];
         if (this.supportedLanguages.includes(browser)) return browser;
@@ -37,7 +38,7 @@ class I18n {
         if (!this.supportedLanguages.includes(lang)) return false;
         if (!this.translations[lang]) await this.loadTranslations(lang);
         this.currentLang = lang;
-        localStorage.setItem('app_language', lang);
+        try { localStorage.setItem('app_language', lang); } catch (e) {}
         document.documentElement.lang = lang;
         this.updateUI();
         return true;
@@ -51,6 +52,10 @@ class I18n {
         document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
             const val = this.t(el.getAttribute('data-i18n-placeholder'));
             if (val !== el.getAttribute('data-i18n-placeholder')) el.placeholder = val;
+        });
+        document.querySelectorAll('[data-i18n-aria-label]').forEach(el => {
+            const val = this.t(el.getAttribute('data-i18n-aria-label'));
+            if (val !== el.getAttribute('data-i18n-aria-label')) el.setAttribute('aria-label', val);
         });
         const titleKey = this.t('meta.title');
         if (titleKey !== 'meta.title') document.title = titleKey;
