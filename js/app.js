@@ -88,7 +88,12 @@
         const tier = TIERS[tierIndex()];
         return Math.round(tier.min + (tier.max - tier.min) * (score() - tier.from) / (tier.to - tier.from));
     }
-    const ageLine = () => /^(ko|ja|zh)/.test(i18n.currentLang) ? `${age()}${t('result.yearsOld')}` : `${age()} ${t('result.yearsOld')}`;
+    // Russian texts can hold three forms for 21, 22 and 25, split by "|". Other languages have one.
+    const plural = (text, value) => {
+        const forms = text.split('|');
+        return forms[{ one: 0, few: 1 }[new Intl.PluralRules('ru').select(value)] ?? 2] || text;
+    };
+    const ageLine = () => `${age()}${/^(ko|ja|zh)/.test(i18n.currentLang) ? '' : ' '}${plural(t('result.yearsOld'), age())}`;
     function openResult() {
         locked = false;
         renderResult();
